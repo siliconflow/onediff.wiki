@@ -7,7 +7,7 @@ docker run --rm -it \
   -v ${PWD}:${PWD} \
   -w ${PWD} \
   -e HF_HOME=${HF_HOME} \
-  -e HUGGING_FACE_HUB_TOKEN=${HUGGING_FACE_HUB_TOKEN} \ # you need register to get a token and agree to the terms to get the access to Stable Diffusion
+  -e HUGGING_FACE_HUB_TOKEN=${HUGGING_FACE_HUB_TOKEN} \ # you need register to get a token
   oneflowinc/oneflow-sd:cu112 \ # cu116, cu118 also supported
   python3 /demos/oneflow-t2i.py # --prompt "a photo of an astronaut riding a horse on mars"
 ```
