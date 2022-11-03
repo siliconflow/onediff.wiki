@@ -1,4 +1,4 @@
-## With Docker
+## 使用 Docker
 
 ```bash
 docker run --rm -it \
@@ -12,8 +12,8 @@ docker run --rm -it \
     python3 /demos/oneflow-t2i.py # --prompt "a photo of an astronaut riding a horse on mars"
 ```
 
-## Without Docker
-### Prerequisites
+## 不使用 Docker
+### 安装 OneFlow
 ```bash
 python3 -m pip config set global.index-url https://pypi.tuna.tsinghua.edu.cn/simple
 python3 -m pip install --pre oneflow -f https://staging.oneflow.info/branch/release/debug-sd/cu112
