@@ -2,14 +2,14 @@
 
 ```bash
 docker run --rm -it \
-    --gpus all --ipc=host --ulimit memlock=-1 --ulimit stack=67108864 \
-    -v ${HF_HOME}:${HF_HOME} \
-    -v ${PWD}:${PWD} \
-    -w ${PWD} \
-    -e HF_HOME=${HF_HOME} \
-    -e HUGGING_FACE_HUB_TOKEN=${HUGGING_FACE_HUB_TOKEN} \
-    oneflowinc/oneflow-sd:cu112 \ # cu116, cu118 also supported
-    python3 /demos/oneflow-t2i.py # --prompt "a photo of an astronaut riding a horse on mars"
+  --gpus all --ipc=host --ulimit memlock=-1 --ulimit stack=67108864 \
+  -v ${HF_HOME}:${HF_HOME} \ # HF_HOME is where the models is cached, usually: ~/.cache/huggingface
+  -v ${PWD}:${PWD} \
+  -w ${PWD} \
+  -e HF_HOME=${HF_HOME} \
+  -e HUGGING_FACE_HUB_TOKEN=${HUGGING_FACE_HUB_TOKEN} \ # you need register to get a token and agree to the terms to get the access to Stable Diffusion
+  oneflowinc/oneflow-sd:cu112 \ # cu116, cu118 also supported
+  python3 /demos/oneflow-t2i.py # --prompt "a photo of an astronaut riding a horse on mars"
 ```
 
 ## 不使用 Docker
