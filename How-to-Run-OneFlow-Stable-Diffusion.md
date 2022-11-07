@@ -1,4 +1,4 @@
-## 使用 Docker
+## Using Docker
 
 ```bash
 docker run --rm -it \
@@ -11,53 +11,62 @@ docker run --rm -it \
   oneflowinc/oneflow-sd:cu112 \
   python3 /demos/oneflow-t2i.py # --prompt "a photo of an astronaut riding a horse on mars"
 ```
+
 - `HF_HOME` is where the models is cached, usually: `$HOME/.cache/huggingface`
 - You need to register to get a token
 - cu116, cu118 also supported
-## 不使用 Docker
-### 安装 OneFlow
+
+## Without Docker
+
+### Install OneFlow
+
 ```bash
 python3 -m pip config set global.index-url https://pypi.tuna.tsinghua.edu.cn/simple
 python3 -m pip install --pre oneflow -f https://staging.oneflow.info/branch/release/debug-sd-conv-gn-geglu/cu112
 ```
-### diffusers 仓库
+
+### Clone & install OneFlow's fork of diffusers
 
 ```bash
 git clone https://github.com/Oneflow-Inc/diffusers.git
 ```
 
-### 安装 (注意这里的 oneflow 和前后的方括号都是有意义的，不可以省略)
+### Install (Note that the `[oneflow]` can't be omitted, including the brackets)
 
 ```
 python3 -m pip install -e .[oneflow]
 ```
 
-### transformers 仓库
+### Clone & install OneFlow's fork of transformers
 
 ```bash
 git clone  https://github.com/Oneflow-Inc/transformers.git
 ```
 
-### 安装 
+### Install
 
 ```
 python3 -m pip install -e .
 ```
 
-### 注意事项
+### Notes
 
-- 因为 stable diffusion 模型取得前要签署一个协议。所以需要注册一个 hugging face 账户然后在网页签协议，之后取得 token 用 `huggingface-cli login` 登陆
+- You need to register a Hugging Face account token and login with `huggingface-cli login`
+
 ```bash
 python3 -m pip install huggingface_hub
 ```
-- 如果命令找不到，可能会在 home 下
+
+- If no command available in the PATH, it might be in the `$HOME/.local/bin`
+
 ```bash
  ~/.local/bin/huggingface-cli login
 ```
+
 ### 运行
 
-- 模型会自动下载，也会自动加载 torch 版本的模型到 oneflow
-- 运行 fp16 版本
+- To run fp16 version:
+
 ```python
 import oneflow as torch
 from diffusers import OneFlowStableDiffusionPipeline
