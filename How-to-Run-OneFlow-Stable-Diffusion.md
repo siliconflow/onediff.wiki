@@ -31,13 +31,13 @@ python3 -m pip install --pre oneflow -f https://staging.oneflow.info/branch/rele
 git clone https://github.com/Oneflow-Inc/diffusers.git
 ```
 
-### Install (Note that the `[oneflow]` can't be omitted, including the brackets)
+#### Install (Note that the `[oneflow]` can't be omitted, including the brackets)
 
 ```
 python3 -m pip install -e .[oneflow]
 ```
 
-### Clone & install OneFlow's fork of transformers
+#### Clone & install OneFlow's fork of transformers
 
 ```bash
 git clone  https://github.com/Oneflow-Inc/transformers.git
