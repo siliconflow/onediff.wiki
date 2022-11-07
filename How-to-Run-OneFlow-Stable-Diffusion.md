@@ -11,7 +11,7 @@ docker run --rm -it \
   oneflowinc/oneflow-sd:cu112 \
   python3 /demos/oneflow-t2i.py # --prompt "a photo of an astronaut riding a horse on mars"
 ```
-- `HF_HOME` is where the models is cached, usually: $HOME/.cache/huggingface
+- `HF_HOME` is where the models is cached, usually: `$HOME/.cache/huggingface`
 - You need to register to get a token
 - cu116, cu118 also supported
 ## 不使用 Docker
