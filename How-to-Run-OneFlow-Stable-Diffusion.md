@@ -63,7 +63,7 @@ python3 -m pip install huggingface_hub
  ~/.local/bin/huggingface-cli login
 ```
 
-### 运行
+### Run
 
 - To run fp16 version:
 
