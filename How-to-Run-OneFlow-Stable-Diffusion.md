@@ -18,7 +18,7 @@ docker run --rm -it \
 ### 安装 OneFlow
 ```bash
 python3 -m pip config set global.index-url https://pypi.tuna.tsinghua.edu.cn/simple
-python3 -m pip install --pre oneflow -f https://staging.oneflow.info/branch/release/debug-sd/cu112
+python3 -m pip install --pre oneflow -f https://staging.oneflow.info/branch/release/debug-sd-conv-gn-geglu/cu112
 ```
 ### diffusers 仓库
 
