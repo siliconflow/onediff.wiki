@@ -1,3 +1,6 @@
+## Prerequisite
+- A CUDA driver with CUDA 11 support
+
 ## Using Docker
 
 ```bash
