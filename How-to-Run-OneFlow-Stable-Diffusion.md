@@ -1,4 +1,5 @@
 ## Prerequisite
+
 - NVIDIA driver with CUDA 11 support
 
 ## Using Docker
@@ -24,10 +25,13 @@ docker run --rm -it \
 ### Install OneFlow
 
 - If you are in China, consider setting up a pip mirror to speed up the download
+
 ```bash
 python3 -m pip config set global.index-url https://pypi.tuna.tsinghua.edu.cn/simple
 ```
+
 - Install oneflow
+
 ```bash
 python3 -m pip install --pre oneflow -f https://staging.oneflow.info/branch/release/debug-sd-conv-gn-geglu/cu112
 ```
@@ -74,52 +78,53 @@ python3 -m pip install huggingface_hub
 
 - To run fp16 version:
 
-```python
-import oneflow as torch
-from diffusers import OneFlowStableDiffusionPipeline
+  ```python
+  import oneflow as torch
+  from diffusers import OneFlowStableDiffusionPipeline
 
-pipe = OneFlowStableDiffusionPipeline.from_pretrained(
-    "CompVis/stable-diffusion-v1-4",
-    use_auth_token=True,
-    revision="fp16",
-    torch_dtype=torch.float16,
-)
+  pipe = OneFlowStableDiffusionPipeline.from_pretrained(
+      "CompVis/stable-diffusion-v1-4",
+      use_auth_token=True,
+      revision="fp16",
+      torch_dtype=torch.float16,
+  )
 
-pipe = pipe.to("cuda")
+  pipe = pipe.to("cuda")
 
-prompt = "a photo of an astronaut riding a horse on mars"
-with torch.autocast("cuda"):
-    images = pipe(prompt).images
-    for i, image in enumerate(images):
-        image.save(f"{prompt}-of-{i}.png")
-```
+  prompt = "a photo of an astronaut riding a horse on mars"
+  with torch.autocast("cuda"):
+      images = pipe(prompt).images
+      for i, image in enumerate(images):
+          image.save(f"{prompt}-of-{i}.png")
+  ```
 
 - Run only 20 inference steps with a DPMSolver scheduler
-```python
-import oneflow as torch
-from diffusers import (
-    OneFlowDPMSolverMultistepScheduler as DPMSolverMultistepScheduler,
-    OneFlowStableDiffusionPipeline as StableDiffusionPipeline,
-)
 
-model_id = "CompVis/stable-diffusion-v1-4"
+  ```python
+  import oneflow as torch
+  from diffusers import (
+      OneFlowDPMSolverMultistepScheduler as DPMSolverMultistepScheduler,
+      OneFlowStableDiffusionPipeline as StableDiffusionPipeline,
+  )
 
-dpm_solver = DPMSolverMultistepScheduler.from_config(model_id, subfolder="scheduler")
+  model_id = "CompVis/stable-diffusion-v1-4"
 
-pipe = StableDiffusionPipeline.from_pretrained(
-    model_id,
-    use_auth_token=True,
-    revision="fp16",
-    torch_dtype=torch.float16,
-    scheduler=dpm_solver,
-    num_inference_steps=20,
-)
+  dpm_solver = DPMSolverMultistepScheduler.from_config(model_id, subfolder="scheduler")
 
-pipe = pipe.to("cuda")
+  pipe = StableDiffusionPipeline.from_pretrained(
+      model_id,
+      use_auth_token=True,
+      revision="fp16",
+      torch_dtype=torch.float16,
+      scheduler=dpm_solver,
+      num_inference_steps=20,
+  )
 
-prompt = "a photo of an astronaut riding a horse on mars"
-with torch.autocast("cuda"):
-    images = pipe(prompt).images
-    for i, image in enumerate(images):
-        image.save(f"{prompt}-of-{i}.png")
-```
+  pipe = pipe.to("cuda")
+
+  prompt = "a photo of an astronaut riding a horse on mars"
+  with torch.autocast("cuda"):
+      images = pipe(prompt).images
+      for i, image in enumerate(images):
+          image.save(f"{prompt}-of-{i}.png")
+  ```
