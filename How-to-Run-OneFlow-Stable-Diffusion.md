@@ -148,15 +148,15 @@ python3 -m pip install huggingface_hub
   ```
 - Run Taiyi Stable Diffusion
   ```python
-import oneflow as torch
-from diffusers import OneFlowStableDiffusionPipeline as StableDiffusionPipeline
+  import oneflow as torch
+  from diffusers import OneFlowStableDiffusionPipeline as StableDiffusionPipeline
 
-pipe = StableDiffusionPipeline.from_pretrained(
+  pipe = StableDiffusionPipeline.from_pretrained(
     "IDEA-CCNL/Taiyi-Stable-Diffusion-1B-Chinese-v0.1",
     torch_dtype=torch.float16,)
-pipe.to('cuda')
+  pipe.to('cuda')
 
-prompt = '飞流直下三千尺，水墨画。'
-image = pipe(prompt, guidance_scale=7.5).images[0]
-image.save(f"飞流.png")
+  prompt = '飞流直下三千尺，水墨画。'
+  image = pipe(prompt, guidance_scale=7.5).images[0]
+  image.save(f"飞流.png")
   ```
