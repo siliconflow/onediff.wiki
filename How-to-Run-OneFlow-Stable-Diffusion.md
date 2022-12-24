@@ -12,7 +12,7 @@ docker run --rm -it \
   -w ${PWD} \
   -e HF_HOME=${HF_HOME} \
   -e HUGGING_FACE_HUB_TOKEN=${HUGGING_FACE_HUB_TOKEN} \
-  oneflowinc/oneflow-sd:cu112 \
+  oneflowinc/oneflow-sd:cu117 \
   python3 /demos/oneflow-t2i.py # --prompt "a photo of an astronaut riding a horse on mars"
 ```
 
