@@ -33,7 +33,7 @@ python3 -m pip config set global.index-url https://pypi.tuna.tsinghua.edu.cn/sim
 - Install oneflow
 
 ```bash
-python3 -m pip install --pre oneflow -f https://staging.oneflow.info/branch/master/cu112
+python3 -m pip install --pre oneflow -f https://staging.oneflow.info/branch/master/cu117
 ```
 
 ### Clone & install OneFlow's fork of diffusers
