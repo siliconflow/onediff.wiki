@@ -74,7 +74,9 @@ python3 -m pip install huggingface_hub
  ~/.local/bin/huggingface-cli login
 ```
 
-### Run
+## Benchmark
+To run benchmarks, check out the [diffusion-benchmark repo](https://github.com/Oneflow-Inc/diffusion-benchmark)
+## Examples
 
 - To run fp16 version:
 
