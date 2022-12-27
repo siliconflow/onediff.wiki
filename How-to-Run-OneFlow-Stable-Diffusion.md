@@ -1,3 +1,6 @@
+## Benchmark
+To run benchmarks, check out the [diffusion-benchmark repo](https://github.com/Oneflow-Inc/diffusion-benchmark)
+
 ## Prerequisite
 
 - NVIDIA driver with CUDA 11 support
@@ -74,8 +77,6 @@ python3 -m pip install huggingface_hub
  ~/.local/bin/huggingface-cli login
 ```
 
-## Benchmark
-To run benchmarks, check out the [diffusion-benchmark repo](https://github.com/Oneflow-Inc/diffusion-benchmark)
 ## Examples
 
 - To run fp16 version:
