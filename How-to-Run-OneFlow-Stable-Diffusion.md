@@ -46,6 +46,7 @@ git clone https://github.com/Oneflow-Inc/diffusers.git
 ```
 
 #### Install (Note that the `[oneflow]` can't be omitted, including the brackets)
+Go to folder `./diffusers`, run:
 
 ```
 python3 -m pip install -e .[oneflow]
