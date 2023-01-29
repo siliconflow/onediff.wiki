@@ -39,6 +39,12 @@ python3 -m pip config set global.index-url https://pypi.tuna.tsinghua.edu.cn/sim
 python3 -m pip install --pre oneflow -f https://staging.oneflow.info/branch/master/cu117
 ```
 
+#### Install transformers
+
+```bash
+python3 -m pip install transformers>=4.26
+```
+
 ### Clone & install OneFlow's fork of diffusers
 
 ```bash
@@ -50,18 +56,6 @@ Go to the OneFlow's fork of diffusers folder `diffusers`, run:
 
 ```
 python3 -m pip install -e .[oneflow]
-```
-
-#### Install transformers
-
-```bash
-python3 -m pip install transformers>=4.26
-```
-
-### Install
-
-```
-python3 -m pip install -e .
 ```
 
 ### Notes
