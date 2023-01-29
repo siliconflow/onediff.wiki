@@ -52,10 +52,10 @@ Go to the OneFlow's fork of diffusers folder `diffusers`, run:
 python3 -m pip install -e .[oneflow]
 ```
 
-#### Clone & install OneFlow's fork of transformers
+#### Install transformers
 
 ```bash
-git clone  https://github.com/Oneflow-Inc/transformers.git
+python3 -m pip install transformers>=4.26
 ```
 
 ### Install
