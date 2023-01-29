@@ -164,3 +164,20 @@ python3 -m pip install huggingface_hub
   image = pipe(prompt, guidance_scale=7.5).images[0]
   image.save(f"飞流.png")
   ```
+- Run AltDiffusion
+  ```python
+  import oneflow as torch
+  from diffusers import OneFlowAltDiffusionPipeline as AltDiffusionPipeline, OneFlowDPMSolverMultistepScheduler as DPMSolverMultistepScheduler
+
+  pipeline = AltDiffusionPipeline.from_pretrained(
+    "BAAI/AltDiffusion-m9",
+    torch_dtype=dtype,
+  )
+  pipeline = pipeline.to("cuda")
+  pipeline.scheduler = DPMSolverMultistepScheduler.from_config(pipeline.scheduler.config)
+
+
+  prompt = "黑暗精灵公主，非常详细，幻想，非常详细，数字绘画，概念艺术，敏锐的焦点，插图"
+  image = pipeline(prompt, num_inference_steps=num_inference_steps).images[0]
+  image.save(f"alt.png")
+  ```
