@@ -178,6 +178,6 @@ python3 -m pip install huggingface_hub
 
 
   prompt = "黑暗精灵公主，非常详细，幻想，非常详细，数字绘画，概念艺术，敏锐的焦点，插图"
-  image = pipeline(prompt, num_inference_steps=num_inference_steps).images[0]
+  image = pipeline(prompt, num_inference_steps=25).images[0]
   image.save(f"alt.png")
   ```
