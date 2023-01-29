@@ -171,7 +171,7 @@ python3 -m pip install huggingface_hub
 
   pipeline = AltDiffusionPipeline.from_pretrained(
     "BAAI/AltDiffusion-m9",
-    torch_dtype=dtype,
+    torch_dtype=torch.float16,
   )
   pipeline = pipeline.to("cuda")
   pipeline.scheduler = DPMSolverMultistepScheduler.from_config(pipeline.scheduler.config)
