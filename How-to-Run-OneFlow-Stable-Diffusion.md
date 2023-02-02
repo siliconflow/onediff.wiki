@@ -42,7 +42,7 @@ python3 -m pip install --pre oneflow -f https://staging.oneflow.info/branch/mast
 ### Install transformers
 
 ```bash
-python3 -m pip install transformers>=4.26
+python3 -m pip install "transformers>=4.26"
 ```
 
 ### Clone & install OneFlow's fork of diffusers
