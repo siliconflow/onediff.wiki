@@ -58,6 +58,8 @@ Go to the OneFlow's fork of diffusers folder `diffusers`, run:
 python3 -m pip install -e .[oneflow]
 ```
 
+If you are using Colab, it is recommended to remove the `-e` here.
+
 ### Notes
 
 - You need to register a Hugging Face account token and login with `huggingface-cli login`
