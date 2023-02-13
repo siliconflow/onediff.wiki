@@ -191,7 +191,7 @@ For problem 1, multiple graphs share the pass-optimized graph and constant folde
 
 For problem 2, offline compilation is supported, and the runtime state such as the execution plan after graph compilation is saved. After compiling once, all online services can load the compilation results and use them. Using graph loading, stable diffusion unet loads 9 graphs, each less than 1s, a total of about 8s, while it took 150s before.
 
-The above methods **applicable to scenarios where the input shape of online reasoning is limited** can significantly reduce GPU memory and compilation time. Suitable for optimizing online services that are limited to a few input sizes.
+The above methods **applicable to scenarios where the input shape of online inference is limited** can significantly reduce GPU memory and compilation time. Suitable for optimizing online services that are limited to a few input sizes.
 
 ## Instructions for usage
 ### Update the next few versions with dependencies:
@@ -253,7 +253,7 @@ The graph cached under the graph cache of the previous pipe is stored under grap
 #### Load the graph and use
 - Execute `pipe.load_graph(graph_save_path, compile_unet=True, compile_vae=True)`, the previously saved cache will be restored
 
-In this way, the previously saved graph is loaded into the graph cache of the pipe, and when the pipe is called for reasoning later, it will hit the cache of the graph, thus avoiding compilation;
+In this way, the previously saved graph is loaded into the graph cache of the pipe, and when the pipe is called for inference later, it will hit the cache of the graph, thus avoiding compilation;
 
 ### Here is a test case
 You can run through to verify this feature: https://github.com/Oneflow-Inc/diffusers/blob/oneflow-fork/tests/test_pipelines_oneflow_graph_load.py
