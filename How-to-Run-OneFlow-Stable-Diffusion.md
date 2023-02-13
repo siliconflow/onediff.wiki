@@ -260,5 +260,6 @@ You can run through to verify this feature: https://github.com/Oneflow-Inc/diffu
 
 ### Related issues
 - https://github.com/Oneflow-Inc/diffusers/pull/83#issuecomment-1413122072
+- https://github.com/Oneflow-Inc/diffusers/issues/75
 - https://github.com/Oneflow-Inc/diffusers/issues/98
 
