@@ -230,10 +230,6 @@ After updating oneflow/transformers/diffusers, you can run the test:
 python3 diffusers/tests/test_pipelines_oneflow_graph_load.py
 ```
 
-- https://github.com/Oneflow-Inc/diffusers/pull/83#issuecomment-1413122072
-- https://github.com/Oneflow-Inc/diffusers/issues/98
-- https://github.com/Oneflow-Inc/diffusers/wiki/How-to-Run-OneFlow-Stable-Diffusion
-
 ### Compile and share between graphs with different input shapes but the same parameters
 Just turn on `pipe.enable_graph_share_mem()`;
 
@@ -261,3 +257,8 @@ In this way, the previously saved graph is loaded into the graph cache of the pi
 
 ### Here is a test case
 You can run through to verify this feature: https://github.com/Oneflow-Inc/diffusers/blob/oneflow-fork/tests/test_pipelines_oneflow_graph_load.py
+
+### Related issues
+- https://github.com/Oneflow-Inc/diffusers/pull/83#issuecomment-1413122072
+- https://github.com/Oneflow-Inc/diffusers/issues/98
+
