@@ -177,4 +177,5 @@ python3 -m pip install huggingface_hub
   image = pipeline(prompt, num_inference_steps=25).images[0]
   image.save(f"alt.png")
   ```
-
+## Deep dive
+[Optimization for Multi-Resolution Picture](https://github.com/Oneflow-Inc/diffusers/wiki/Optimization-for-Multi-Resolution-Picture)
