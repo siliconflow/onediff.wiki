@@ -47,6 +47,7 @@ python3 -m pip install "transformers>=4.26" "diffusers[torch]==0.12.1"
 ```bash
 python3 -m pip uninstall accelerate -y
 python3 -m pip install onediff
+python3 -m onediff.demo
 ```
 
 ### Notes
