@@ -13,7 +13,7 @@ docker run --rm -it \
   -e HF_HOME=${HF_HOME} \
   -e HUGGING_FACE_HUB_TOKEN=${HUGGING_FACE_HUB_TOKEN} \
   oneflowinc/onediff:cu117 \
-  python3 onediff.demo # --prompt "a photo of an astronaut riding a horse on mars"
+  python3 -m onediff.demo # --prompt "a photo of an astronaut riding a horse on mars"
 ```
 
 - `HF_HOME` is where the models is cached, usually: `$HOME/.cache/huggingface`
