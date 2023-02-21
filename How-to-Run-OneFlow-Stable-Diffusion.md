@@ -1,7 +1,3 @@
-## Benchmark
-
-To run benchmarks, check out the [diffusion-benchmark repo](https://github.com/Oneflow-Inc/diffusion-benchmark)
-
 ## Prerequisite
 
 - NVIDIA driver with CUDA 11 support
@@ -183,3 +179,7 @@ python3 -m pip install huggingface_hub
 ## Deep dive
 
 [Optimization for Multi-Resolution Picture](https://github.com/Oneflow-Inc/diffusers/wiki/Optimization-for-Multi-Resolution-Picture)
+
+## Benchmark
+
+To run benchmarks, check out the [diffusion-benchmark repo](https://github.com/Oneflow-Inc/diffusion-benchmark)
