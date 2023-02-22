@@ -24,7 +24,7 @@ docker run --rm -it \
 
 ### Install OneFlow
 
-- If you are in China, consider setting up a pip mirror to speed up the download
+- (Optional) If you are in China, consider setting up a pip mirror to speed up the download
 
 ```bash
 python3 -m pip config set global.index-url https://pypi.tuna.tsinghua.edu.cn/simple
