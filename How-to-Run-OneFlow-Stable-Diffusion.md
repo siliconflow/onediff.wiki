@@ -183,4 +183,5 @@ python3 -m pip install huggingface_hub
 
 ## Benchmark
 
-To run benchmarks, check out the [diffusion-benchmark repo](https://github.com/Oneflow-Inc/diffusion-benchmark)
+- [benchmarks in onediff repo](https://github.com/Oneflow-Inc/diffusers/tree/main/benchmarks)
+- [diffusion-benchmark repo](https://github.com/Oneflow-Inc/diffusion-benchmark)
