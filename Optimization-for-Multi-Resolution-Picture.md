@@ -13,40 +13,11 @@ For problem 2, offline compilation is supported, and the runtime state such as t
 The above methods **applicable to scenarios where the input shape of online inference is limited** can significantly reduce GPU memory and compilation time. Suitable for optimizing online services that are limited to a few input sizes.
 
 ## Instructions for usage
-### Update the next few versions with dependencies:
-#### Update OneFlow
+Follow the readme to install the latest version diffusers of oneflow: https://github.com/Oneflow-Inc/diffusers
 
-  - Nightly
-    ```
-    python3 -m pip install --pre oneflow -f https://staging.oneflow.info/branch/master/[PLATFORM]
-    ```
-  - All available `[PLATFORM]`:
-    | Platform |CUDA Driver Version| Supported GPUs |
-    |---|---|---|
-    | cu117 | >= 450.80.02 | GTX 10xx, RTX 20xx, A100, RTX 30xx |
-    | cu102 | >= 440.33 | GTX 10xx, RTX 20xx |
-    | cpu | N/A | N/A |
-
-#### Update transformers
-Delete the local folder which contains the oneflow fork of transformers, directly use the official transformers
-
+Then you can run the test:
 ```
-python3 -m pip install transformers>=4.26
-```
-#### Update diffusers
-```
-cd diffusers
-
-git checkout oneflow-fork
-
-git pull origin oneflow-fork
-
-python3 -m pip install -e .[oneflow]
-```
-
-After updating oneflow/transformers/diffusers, you can run the test:
-```
-python3 diffusers/tests/test_pipelines_oneflow_graph_load.py
+python3 diffusers/examples/text_to_image_graph_load.py
 ```
 
 ### Compile and share between graphs with different input shapes but the same parameters
@@ -75,7 +46,7 @@ The graph cached under the graph cache of the previous pipe is stored under grap
 In this way, the previously saved graph is loaded into the graph cache of the pipe, and when the pipe is called for inference later, it will hit the cache of the graph, thus avoiding compilation;
 
 ### Here is a test case
-You can run through to verify this feature: https://github.com/Oneflow-Inc/diffusers/blob/oneflow-fork/tests/test_pipelines_oneflow_graph_load.py
+You can run through to verify this feature: https://github.com/Oneflow-Inc/diffusers/blob/main/examples/text_to_image_graph_load.py
 
 ### Related issues
 - https://github.com/Oneflow-Inc/diffusers/pull/83#issuecomment-1413122072
