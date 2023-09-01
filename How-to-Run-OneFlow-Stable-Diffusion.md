@@ -33,7 +33,7 @@ python3 -m pip config set global.index-url https://pypi.tuna.tsinghua.edu.cn/sim
 - Install oneflow
 
 ```bash
-python3 -m pip install --pre oneflow -f https://staging.oneflow.info/branch/master/cu117
+python3 -m pip install --pre oneflow -f https://oneflow-staging.oss-cn-beijing.aliyuncs.com/branch/master/cu117
 ```
 
 ### Install transformers and diffusers
