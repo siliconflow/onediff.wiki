@@ -1,11 +1,13 @@
 To optimize CUDA memory and shorten online multi-graph compilation time, nn.Graph supports multi-graph sharing and offline compilation through dynamic input shape.
 
 ## Graph supporting dynamic input shape with cache
+
 OneFlow's nn.Graph supports enabling dynamic input shape by using the with_dynamic_input_shape() decorator. This enables nn.Graph to automatically determine the graph shape at runtime based on input tensor size.
 
 nn.Graph can recompile for each new shape size, cache the compiled result, and reuse the compiled result when the same shape is inputted again. Multiple cached compiled graphs support memory sharing. The default number of cached graphs is 10, which can be configured via the size parameter.
 
-### Define original graph (without dynamic input shape) 
+### Define original graph (without dynamic input shape)
+
 ```python
 import oneflow as flow
 class LinearGraph(flow.nn.Graph):
@@ -17,7 +19,8 @@ class LinearGraph(flow.nn.Graph):
         return self.my_linear(x)
 ```
 
-### Define graph (with dynamic input shape) 
+### Define graph (with dynamic input shape)
+
 ```python
 import oneflow as flow
 class LinearGraph(flow.nn.Graph):
@@ -30,7 +33,9 @@ class LinearGraph(flow.nn.Graph):
     def build(self, x):
         return self.my_linear(x)
 ```
-### Initialize and call graph (with dynamic input shape) 
+
+### Initialize and call graph (with dynamic input shape)
+
 ```python
 linear_g = LinearGraph()
 
@@ -40,6 +45,7 @@ linear_g(x_with_shape1)
 ```
 
 ### Configure cache size
+
 The multi-graph caching mechanism supports setting the cache size, with the default size being 10.
 
 ```python
@@ -55,8 +61,11 @@ class LinearGraph(flow.nn.Graph):
 ```
 
 ## Save and load compiled graphs with dynamic input shape
+
 OneFlow's nn.Graph supports saving and loading compiled graphs. Loading can be executed directly without the need for compilation. This feature allows users to obtain the state dictionary of compiled graphs and reload them for future use.
+
 ### Save compiled graphs
+
 ```python
 class LinearGraph(flow.nn.Graph):
     @flow.nn.Graph.with_dynamic_input_shape()
@@ -80,6 +89,7 @@ flow.save(state_dict, filename)
 ```
 
 ### Load compiled graphs
+
 ```python
 linear_g = LinearGraph()
 
@@ -91,4 +101,5 @@ linear_g.load_runtime_state_dict(state_dict)
 linear_g(x_with_shape0)
 linear_g(x_with_shape1)
 ```
+
 > **Note**: The Save and Load cannot be the same process instance. Usually you need to start a process to save graphs first, and then start a process to load graphs.
