@@ -125,6 +125,4 @@ python demo.py && python demo.py
 
 ### related examples
 
-<a href="https://github.com/Oneflow-Inc/diffusers/blob/refactor-backend/examples/text_to_image_sdxl_fp16.py" target="_new">Example 1: <code>text_to_image_sdxl_fp16.py</code></a>
-
-<a href="https://github.com/Oneflow-Inc/diffusers/blob/refactor-backend/examples/text_to_image_sdxl_fp16_with_oneflow_compile.py" target="_new">Example 2: <code>text_to_image_sdxl_fp16_with_oneflow_compile.py</code></a>
+<a href="https://github.com/Oneflow-Inc/diffusers/blob/main/examples/text_to_image_sdxl.py" target="_new">Example 1: <code>text_to_image_sdxl_fp16.py</code></a>
