@@ -30,7 +30,7 @@ Before you begin, ensure that you meet the following prerequisites:
    ```shell
    git clone https://github.com/Oneflow-Inc/diffusers.git
    cd diffusers
-   pip install .
+   python3 -m pip install -e .
    ```
 
 #### Install OneFlow
