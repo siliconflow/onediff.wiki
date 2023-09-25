@@ -125,4 +125,4 @@ python demo.py && python demo.py
 
 ### related examples
 
-<a href="https://github.com/Oneflow-Inc/diffusers/blob/main/examples/text_to_image_sdxl.py" target="_new">Example 1: <code>text_to_image_sdxl_fp16.py</code></a>
+<a href="https://github.com/Oneflow-Inc/diffusers/blob/main/examples/text_to_image_sdxl.py" target="_new">Example 1: <code>text_to_image_sdxl.py</code></a>
