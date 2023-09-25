@@ -1,3 +1,7 @@
+## What's new
+
+[Run Stable-Diffusion-XL with OneFlow](Stable-Diffusion-XL-1.0-on-OneFlow.md)
+
 ## Prerequisite
 
 - NVIDIA driver with CUDA 11 support
@@ -69,53 +73,25 @@ python3 -m pip install huggingface_hub
 - To run fp16 version:
 
   ```python
+  import argparse
+  from onediff.infer_compiler import oneflow_compile
+  from diffusers import StableDiffusionPipeline
   import oneflow as flow
+  import torch
 
-  flow.mock_torch.enable()
-  from onediff import OneFlowStableDiffusionPipeline
-
-  pipe = OneFlowStableDiffusionPipeline.from_pretrained(
-      "CompVis/stable-diffusion-v1-4",
+  pipe = StableDiffusionPipeline.from_pretrained(
+      "runwayml/stable-diffusion-v1-5",
       use_auth_token=True,
       revision="fp16",
-      torch_dtype=flow.float16,
+      torch_dtype=torch.float16,
   )
 
   pipe = pipe.to("cuda")
+  pipe.unet = oneflow_compile(pipe.unet)
 
   prompt = "a photo of an astronaut riding a horse on mars"
   with flow.autocast("cuda"):
       images = pipe(prompt).images
-      for i, image in enumerate(images):
-          image.save(f"{prompt}-of-{i}.png")
-  ```
-
-- Run only 20 inference steps with a DPMSolver scheduler
-
-  ```python
-  import oneflow as flow
-
-  flow.mock_torch.enable()
-  from diffusers import DPMSolverMultistepScheduler
-  from onediff import OneFlowStableDiffusionPipeline
-
-  model_id = "CompVis/stable-diffusion-v1-4"
-
-  dpm_solver = DPMSolverMultistepScheduler.from_config(model_id, subfolder="scheduler")
-
-  pipe = OneFlowStableDiffusionPipeline.from_pretrained(
-      model_id,
-      use_auth_token=True,
-      revision="fp16",
-      torch_dtype=flow.float16,
-      scheduler=dpm_solver
-  )
-
-  pipe = pipe.to("cuda")
-
-  prompt = "a photo of an astronaut riding a horse on mars"
-  with flow.autocast("cuda"):
-      images = pipe(prompt, num_inference_steps=20).images
       for i, image in enumerate(images):
           image.save(f"{prompt}-of-{i}.png")
   ```
@@ -123,58 +99,23 @@ python3 -m pip install huggingface_hub
 - Run Stable Diffusion 2.0
 
   ```python
-  import oneflow as flow
-  flow.mock_torch.enable()
-
-  from diffusers import EulerDiscreteScheduler
-  from onediff import OneFlowStableDiffusionPipeline
+  import cv2
+  import torch
+  from onediff.infer_compiler import oneflow_compile
+  from diffusers import StableDiffusionPipeline, EulerDiscreteScheduler
 
   model_id = "stabilityai/stable-diffusion-2"
   # Use the Euler scheduler here instead
   scheduler = EulerDiscreteScheduler.from_pretrained(model_id, subfolder="scheduler")
-  pipe = OneFlowStableDiffusionPipeline.from_pretrained(
-      model_id, scheduler=scheduler, revision="fp16", torch_dtype=flow.float16
+  pipe = StableDiffusionPipeline.from_pretrained(
+      model_id, scheduler=scheduler, revision="fp16", torch_dtype=torch.float16
   )
   pipe = pipe.to("cuda")
-
+  pipe.unet = oneflow_compile(pipe.unet)
   prompt = "a photo of an astronaut riding a horse on mars"
   image = pipe(prompt, height=768, width=768).images[0]
 
   image.save("astronaut_rides_horse.png")
-  ```
-
-- Run AltDiffusion
-
-  ```python
-  import oneflow as flow
-
-  flow.mock_torch.enable()
-  from onediff import OneFlowAltDiffusionPipeline
-
-
-  pipe = OneFlowAltDiffusionPipeline.from_pretrained("BAAI/AltDiffusion-m9", torch_dtype=flow.float16)
-  pipe = pipe.to("cuda")
-  prompt = "黑暗精灵公主，非常详细，幻想，非常详细，数字绘画，概念艺术，敏锐的焦点，插图"
-  with flow.autocast("cuda"):
-      images = pipe(prompt).images
-      for i, image in enumerate(images):
-          image.save(f"{prompt}-of-{i}.png")
-  ```
-
-- Run Taiyi Stable Diffusion (**This hasn't been ported to mock version**)
-
-  ```python
-  import oneflow as torch
-  from diffusers import OneFlowStableDiffusionPipeline as StableDiffusionPipeline
-
-  pipe = StableDiffusionPipeline.from_pretrained(
-    "IDEA-CCNL/Taiyi-Stable-Diffusion-1B-Chinese-v0.1",
-    torch_dtype=torch.float16,)
-  pipe.to('cuda')
-
-  prompt = '飞流直下三千尺，水墨画。'
-  image = pipe(prompt, guidance_scale=7.5).images[0]
-  image.save(f"飞流.png")
   ```
 
 ## Deep dive
