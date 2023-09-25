@@ -1,6 +1,6 @@
 ## What's new
 
-[Run Stable-Diffusion-XL with OneFlow](Stable-Diffusion-XL-1.0-on-OneFlow.md)
+[Run Stable-Diffusion-XL with OneFlow](Stable-Diffusion-XL-1.0-on-OneFlow)
 
 ## Prerequisite
 
