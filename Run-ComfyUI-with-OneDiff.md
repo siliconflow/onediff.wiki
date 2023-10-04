@@ -15,7 +15,7 @@ docker run -it --shm-size=8G -P --privileged --runtime=nvidia --rm \
     oneflowinc/comfyui-onediff python /app/ComfyUI/main.py
 ```
 
-The directory structure of `/path/to/comfyui/models` should follow the structure of [ComfyUI/models](https://github.com/comfyanonymous/ComfyUI/tree/master/models) which means:
+**NOTE** The directory structure of `/path/to/comfyui/models` should follow the structure of [ComfyUI/models](https://github.com/comfyanonymous/ComfyUI/tree/master/models) which means:
 
 ```text
 models/
