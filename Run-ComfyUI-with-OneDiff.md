@@ -3,7 +3,7 @@
 Run the following command to download the pre-installed image of ComfyUI + OneDiff:
 
 ```bash
-docker pull registry.cn-beijing.aliyuncs.com/oneflow/comfyui-onediff:latest
+docker pull oneflowinc/comfyui-onediff:latest
 ```
 
 ## Run the Image
@@ -12,7 +12,7 @@ docker pull registry.cn-beijing.aliyuncs.com/oneflow/comfyui-onediff:latest
 docker run -it --shm-size=8G -P --privileged --runtime=nvidia --rm \
     --gpus all --network host \
     -v /path/to/comfyui/models/:/app/ComfyUI/models/ \
-    registry.cn-beijing.aliyuncs.com/oneflow/comfyui-onediff python /app/ComfyUI/main.py
+    oneflowinc/comfyui-onediff python /app/ComfyUI/main.py
 ```
 
 The directory structure of `/path/to/comfyui/models` should follow the structure of [ComfyUI/models](https://github.com/comfyanonymous/ComfyUI/tree/master/models) which means:
