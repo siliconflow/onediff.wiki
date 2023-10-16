@@ -11,11 +11,14 @@ docker pull oneflowinc/comfyui-onediff:latest
 ```bash
 docker run -it --shm-size=8G -P --privileged --runtime=nvidia --rm \
     --gpus all --network host \
+    -e ONEDIFF_INITIAL_PACKAGE_NAMES_FOR_CLASS_PROXIES=diffusers,/app/ComfyUI/comfy \
     -v /path/to/comfyui/models/:/app/ComfyUI/models/ \
     oneflowinc/comfyui-onediff python /app/ComfyUI/main.py
 ```
 
-**NOTE** The directory structure of `/path/to/comfyui/models` should follow the structure of [ComfyUI/models](https://github.com/comfyanonymous/ComfyUI/tree/master/models) which means:
+**NOTE** 
+- `ONEDIFF_INITIAL_PACKAGE_NAMES_FOR_CLASS_PROXIES=diffusers,/app/ComfyUI/comfy` is required
+- The directory structure of `/path/to/comfyui/models` should follow the structure of [ComfyUI/models](https://github.com/comfyanonymous/ComfyUI/tree/master/models) which means:
 
 ```text
 models/
