@@ -43,7 +43,7 @@ python3 -m pip install --pre oneflow -f https://oneflow-staging.oss-cn-beijing.a
 ### Install transformers and diffusers
 
 ```bash
-python3 -m pip install "torch" "transformers==4.27.1" "diffusers[torch]==0.15.1"
+python3 -m pip install "torch" "transformers==4.27.1" "diffusers[torch]==0.19.3"
 ```
 
 ### OneFlow's backend of diffusers and run demo
