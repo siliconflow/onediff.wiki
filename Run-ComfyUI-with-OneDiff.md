@@ -17,6 +17,7 @@ docker run -it --shm-size=8G -P --privileged --runtime=nvidia --rm \
 ```
 
 **NOTE** 
+- If you would like to run graph by VM, set env variable `ONEFLOW_RUN_GRAPH_BY_VM=1`
 - The env variable `ONEDIFF_INITIAL_PACKAGE_NAMES_FOR_CLASS_PROXIES=diffusers,/app/ComfyUI/comfy` is required
 - The directory structure of `/path/to/comfyui/models` should follow the structure of [ComfyUI/models](https://github.com/comfyanonymous/ComfyUI/tree/master/models) which means:
 
