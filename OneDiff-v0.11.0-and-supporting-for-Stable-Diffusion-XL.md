@@ -16,7 +16,7 @@ https://github.com/Oneflow-Inc/diffusers#performance
 ## Installation Guide 🛠️ 
 Please refer to the [README](https://github.com/Oneflow-Inc/diffusers/tree/main#oneflow-diffusers).
 
-## Demo
+## Demo :cookie:
 
 <details open>
 <summary> demo.py </summary>
