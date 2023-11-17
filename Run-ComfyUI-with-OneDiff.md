@@ -13,7 +13,7 @@ docker run -it --shm-size=8G -P --privileged --runtime=nvidia --rm \
     --gpus all --network host \
     -v /path/to/comfyui/models/checkpoints:/app/ComfyUI/models/checkpoints \
     -v /path/to/comfyui/models/loras:/app/ComfyUI/models/loras \
-    oneflowinc/comfyui-onediff python /app/ComfyUI/main.py
+    oneflowinc/comfyui-onediff:latest python /app/ComfyUI/main.py
 ```
 
 **NOTE** 
