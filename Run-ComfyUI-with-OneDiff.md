@@ -1,6 +1,6 @@
 ## Download the Image
 
-Run the following command to download the pre-installed image of ComfyUI + OneDiff:
+Run the following command to download the pre-installed image of OneDiff Enterprise Edition with ComfyUI:
 
 ```bash
 docker pull oneflowinc/comfyui-onediff:latest
