@@ -11,15 +11,15 @@ docker pull oneflowinc/comfyui-onediff:latest
 ```bash
 docker run -it --shm-size=8G -P --privileged --runtime=nvidia --rm \
     --gpus all --network host \
-    -e ONEDIFF_INITIAL_PACKAGE_NAMES_FOR_CLASS_PROXIES=diffusers,/app/ComfyUI/comfy \
-    -v /path/to/comfyui/models/:/app/ComfyUI/models/ \
+    -v /path/to/comfyui/models/checkpoints:/app/ComfyUI/models/checkpoints \
+    -v /path/to/comfyui/models/loras:/app/ComfyUI/models/loras \
     oneflowinc/comfyui-onediff python /app/ComfyUI/main.py
 ```
 
 **NOTE** 
 
-- The env variable `ONEDIFF_INITIAL_PACKAGE_NAMES_FOR_CLASS_PROXIES=diffusers,/app/ComfyUI/comfy` is required
-- The directory structure of `/path/to/comfyui/models` should follow the structure of [ComfyUI/models](https://github.com/comfyanonymous/ComfyUI/tree/master/models) which means:
+- There is our quantization model of SDXL within the docker image whose path is`/app/ComfyUI/models/unet_int8/unet_int8`. Please be cautious not to overwrite it due to mapping paths.
+- The directory structure of `/app/ComfyUI/models` within the docker image should follow the structure of [ComfyUI/models](https://github.com/comfyanonymous/ComfyUI/tree/master/models) which means:
 
 ```text
 models/
@@ -50,12 +50,18 @@ In the menu's section "Add Node/utils", there is a "Model Speed Up" Node that ta
 
 **Load the screenshot images below in ComfyUI to try the workflow**
 
-### SDXL Workflow
+### SDXL Workflow (ComfyUI default workflow)
 
 ![onediff-sdxl-workflow](https://github.com/Oneflow-Inc/diffusers/assets/3351623/65901b03-f925-48fd-b09f-0d2db025b3ac)
 
 
 ### LoRA
 
-![onediff-lora-workflow](https://github.com/Oneflow-Inc/diffusers/assets/3351623/3744a456-e772-4f5f-ae04-3ec2e44ae598)
+
+![lora-onediff](https://github.com/Oneflow-Inc/diffusers/assets/3351623/70010c56-779a-4300-8948-976dc77260c7)
+
+
+### OneDiff Enterprise Compared with Origin ComfyUI 
+
+![onediff-pro](https://github.com/Oneflow-Inc/diffusers/assets/3351623/51fa7d9c-a031-484b-a9a3-898e7f3a7dd8)
 
