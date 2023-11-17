@@ -18,7 +18,7 @@ docker run -it --shm-size=8G -P --privileged --runtime=nvidia --rm \
 
 **NOTE** 
 
-- There is our quantization model of SDXL within the docker image whose path is`/app/ComfyUI/models/unet_int8/unet_int8`. Please be cautious not to overwrite it due to mapping paths.
+- We have preloaded some models within the Docker image, with their respective paths being `/app/ComfyUI/models/unet_int8/unet_int8`, `/app/ComfyUI/models/loras/watercolor_v1_sdxl_lora.safetensors`. Please be cautious not to overwrite it due to mapping paths if you want use them.
 - The directory structure of `/app/ComfyUI/models` within the docker image should follow the structure of [ComfyUI/models](https://github.com/comfyanonymous/ComfyUI/tree/master/models) which means:
 
 ```text
