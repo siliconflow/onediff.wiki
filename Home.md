@@ -1,3 +1,24 @@
 Welcome to the wiki of OneDiff!
 
-- Stable Diffusion XL 1.0 and OneDiff v 0.11: https://github.com/Oneflow-Inc/diffusers/wiki/OneDiff-v0.11-and-supporting-for-Stable-Diffusion-XL
+# OneDiff Roadmap
+
+**Note: Enterprise Edition contains all the functionality in Community Edition.**
+
+Feature stages
+* stable: release for public usage, and has long term support; 
+* beta: release for professional usage, and has long term support; 
+* alpha: early release for expert usage, and is under active development; 
+
+|               |                             | HF diffusers |            | ComfyUI   |            | SD web UI |            |
+|---------------|-----------------------------|--------------|------------|-----------|------------|-----------|------------|
+|               |                             | Community    | Enterprise | Community | Enterprise | Community | Enterprise |
+| Models(Image) | SD 1.5                      | stable       | stable     | stable    | stable     | beta          | beta           |
+|               | SD 2.1                      | stable       | stable     | stable    | stable     | beta          | beta          |
+|               | SDXL                        | stable       | stable     | stable    | stable     | beta| beta |
+|               | LoRA                        | stable       | | stable    | | beta|            |
+|               | ControlNet                  | stable       |            | stable    |            |           |            |
+|               | SDXL Turbo                  | stable       |            | stable    |            |           |            |
+|               | LCM                         | stable       |            | stable    |            |           |            |
+|               | SDXL DeepCache                   | stable       | beta | stable    | beta |           |            |
+| Models(Video) | SVD(stable Video Diffusion) | beta| alpha      | beta| alpha|           |            |
+|               | SVD DeepCache                   | beta | alpha| beta| alpha|           |            |
