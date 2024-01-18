@@ -1,5 +1,3 @@
-Welcome to the wiki of OneDiff!
-
 # OneDiff Roadmap
 
 **Note: Enterprise Edition contains all the functionality in Community Edition.**
