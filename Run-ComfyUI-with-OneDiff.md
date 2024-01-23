@@ -1,1 +1,1 @@
-Please see [OneDiff ComfyUI Nodes README](https://github.com/siliconflow/onediff/blob/main/onediff_comfy_nodes/README.md)
+Please refer to [OneDiff ComfyUI Nodes README](https://github.com/siliconflow/onediff/blob/main/onediff_comfy_nodes/README.md)
