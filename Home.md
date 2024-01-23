@@ -4,7 +4,7 @@
 
 Feature stages
 * stable: release for public usage, and has long-term support; 
-* beta: release for professional usage, and has long term support; 
+* beta: release for professional usage, and has long-term support; 
 * alpha: early release for expert usage, and is **under active development**; 
 
 |               |                             | HF diffusers |            | ComfyUI   |            | SD web UI |            |
