@@ -3,7 +3,7 @@
 **Note: Enterprise Edition contains all the functionality in Community Edition.**
 
 Feature stages
-* stable: release for public usage, and has long term support; 
+* stable: release for public usage, and has long-term support; 
 * beta: release for professional usage, and has long term support; 
 * alpha: early release for expert usage, and is **under active development**; 
 
