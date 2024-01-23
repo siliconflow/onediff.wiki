@@ -1,1 +1,0 @@
-https://github.com/Oneflow-Inc/onediff#install-with-pip-or-using-in-docker
