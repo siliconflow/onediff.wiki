@@ -3,7 +3,7 @@ https://github.com/siliconflow/onediff?tab=readme-ov-file#install-from-source-or
 
 
 ## How to Debug
-### Enable ONEDIFF_DEBUG
+#### Enable ONEDIFF_DEBUG
 ```
 export ONEDIFF_DEBUG=1
 ```
@@ -11,7 +11,7 @@ This will enable the debug info of:
 - code transform process of oneflow_compile;
 - graph build process of nn.Graph in oneflow_compile;
 
-### Enable ONEFLOW_DEBUG_MODE
+#### Enable ONEFLOW_DEBUG_MODE
 ```
 export ONEFLOW_DEBUG_MODE=1
 ```
