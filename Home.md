@@ -22,3 +22,5 @@ Feature stages
 |               | SVD DeepCache                   | beta | alpha| beta| alpha|           |            |
 
 
+# OneDiff News
+- Reddit: https://www.reddit.com/search/?q=onediff
