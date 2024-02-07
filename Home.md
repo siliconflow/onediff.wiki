@@ -2,7 +2,7 @@
 
 **Note: Enterprise Edition contains all the functionality in Community Edition.**
 
-Feature stages
+## Feature stages
 * stable: release for public usage, and has long-term support; 
 * beta: release for professional usage, and has long-term support; 
 * alpha: early release for expert usage, and is **under active development**; 
@@ -21,6 +21,8 @@ Feature stages
 | Models(Video) | SVD(stable Video Diffusion) | beta| alpha      | beta| alpha|           |            |
 |               | SVD DeepCache                   | beta | alpha| beta| alpha|           |            |
 
+## Milestone for issues
+- https://github.com/siliconflow/onediff/milestones
 
-# OneDiff News
+## OneDiff News
 - Reddit: https://www.reddit.com/search/?q=onediff
