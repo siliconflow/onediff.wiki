@@ -18,8 +18,8 @@
 |               | SDXL Turbo                  | stable       |            | stable    |            |           |            |
 |               | LCM                         | stable       |            | stable    |            |           |            |
 |               | SDXL DeepCache                   | stable       | beta | stable    | beta |           |            |
-| Models(Video) | SVD(stable Video Diffusion) | beta| alpha      | beta| alpha|           |            |
-|               | SVD DeepCache                   | beta | alpha| beta| alpha|           |            |
+| Models(Video) | SVD(stable Video Diffusion) | stable| beta      | stable| beta|           |            |
+|               | SVD DeepCache                   | stable | beta| stable| beta|           |            |
 
 ## Milestone for issues
 - https://github.com/siliconflow/onediff/milestones
