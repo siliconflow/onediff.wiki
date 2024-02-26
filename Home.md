@@ -1,5 +1,12 @@
 # OneDiff Roadmap
 
+## OneDiff Milestones
+- https://github.com/siliconflow/onediff/milestones
+
+## OneDiff News
+- Reddit: https://www.reddit.com/search/?q=onediff
+
+## OneDiff Feature stage
 **Note: Enterprise Edition contains all the functionality in Community Edition.**
 
 ## Feature stages
@@ -20,9 +27,3 @@
 |               | SDXL DeepCache                   | stable       | beta | stable    | beta |           |            |
 | Models(Video) | SVD(stable Video Diffusion) | stable| beta      | stable| beta|           |            |
 |               | SVD DeepCache                   | stable | beta| stable| beta|           |            |
-
-## Milestone for issues
-- https://github.com/siliconflow/onediff/milestones
-
-## OneDiff News
-- Reddit: https://www.reddit.com/search/?q=onediff
