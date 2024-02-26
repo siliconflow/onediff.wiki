@@ -1,15 +1,13 @@
 # OneDiff Roadmap
 
-## OneDiff Milestones
+## Milestones
 - https://github.com/siliconflow/onediff/milestones
 
-## OneDiff News
+## News
 - Reddit: https://www.reddit.com/search/?q=onediff
 
-## OneDiff Feature stage
-**Note: Enterprise Edition contains all the functionality in Community Edition.**
-
 ## Feature stages
+**Note: Enterprise Edition contains all the functionality in Community Edition.**
 * stable: release for public usage, and has long-term support; 
 * beta: release for professional usage, and has long-term support; 
 * alpha: early release for expert usage, and is **under active development**; 
