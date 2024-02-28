@@ -28,5 +28,5 @@
 
 ### Adoption of OneDiff Community Edition 
 OneDiff Community Edition is trusted by the leading AIGC Tech companies/organizations to power their production.
-- todo format: `[name](link)`
+- todo format: `[name](link to homepage)`
  
