@@ -26,5 +26,7 @@
 | Models(Video) | SVD(stable Video Diffusion) | stable| beta      | stable| beta|           |            |
 |               | SVD DeepCache                   | stable | beta| stable| beta|           |            |
 
-## OneDiff Community Editon is trusted by leading companies in AIGC to power their production 
+## Adoption of OneDiff Community Edition 
+OneDiff Community Edition is trusted by leading companies in AIGC to power their production.
+- todo
  
