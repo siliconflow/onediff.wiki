@@ -1,12 +1,12 @@
 # OneDiff Roadmap
 
-## Milestones
+### Milestones
 - https://github.com/siliconflow/onediff/milestones
 
-## News
+### News
 - Reddit: https://www.reddit.com/search/?q=onediff
 
-## Feature stages
+### Feature stages
 **Note: Enterprise Edition contains all the functionality in Community Edition.**
 * stable: release for public usage, and has long-term support; 
 * beta: release for professional usage, and has long-term support; 
@@ -26,7 +26,7 @@
 | Models(Video) | SVD(stable Video Diffusion) | stable| beta      | stable| beta|           |            |
 |               | SVD DeepCache                   | stable | beta| stable| beta|           |            |
 
-## Adoption of OneDiff Community Edition 
-OneDiff Community Edition is trusted by leading companies in AIGC to power their production.
+### Adoption of OneDiff Community Edition 
+OneDiff Community Edition is trusted by leading AIGC companies to power their production.
 - todo
  
