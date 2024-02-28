@@ -27,6 +27,6 @@
 |               | SVD DeepCache                   | stable | beta| stable| beta|           |            |
 
 ### Adoption of OneDiff Community Edition 
-OneDiff Community Edition is trusted by leading AIGC companies to power their production.
+OneDiff Community Edition is trusted by the leading AIGC companies/organizations to power their production.
 - todo
  
