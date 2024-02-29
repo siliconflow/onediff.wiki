@@ -13,10 +13,11 @@
 (Omniinfer, https://medium.com/@admin_13769/stable-diffusion-accelerated-up-to-211-2-202b36ac8090)
 
 ### twitter feedback
-[onediff related tweet on twitter](https://twitter.com/search?q=%22onediff%22&src=typed_query&f=live)
+- [onediff related tweet on twitter](https://twitter.com/search?q=%22onediff%22&src=typed_query&f=live)
 
 ### Github feedback
-[onediff adoption on GitHub public repository](https://github.com/search?q=%22from+onediff+%22+OR+%22import+onediff+%22+OR+%22+oneflow_compile%22+OR+%22from+onediff.infer_compiler%22+OR+%22OneDiff+integration%22+-org%3AOneflow-Inc+-org%3Asiliconflow+NOT+is%3Afork&type=code)
+- [onediff adoption on GitHub public repository](https://github.com/search?q=%22from+onediff+%22+OR+%22import+onediff+%22+OR+%22+oneflow_compile%22+OR+%22from+onediff.infer_compiler%22+OR+%22OneDiff+integration%22+-org%3AOneflow-Inc+-org%3Asiliconflow+NOT+is%3Afork&type=code)
+- [stars](https://github.com/siliconflow/onediff/stargazers)
 
 
 ## Feature stages
