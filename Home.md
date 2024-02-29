@@ -27,6 +27,7 @@
 
 ### Feedbacks
 > (onediff) "improves the visual quality of the result, almost halves inference time and the only penalty is a small wait at compilation time. What a great job!" (felixsanz, https://www.felixsanz.dev/articles/ultimate-guide-to-optimizing-stable-diffusion-xl)
+
 > (onediff) "achieves a relative speedup of 211.2% compared to Xformers on RTX 3090, and a speedup of 205.6% on RTX 4090."(Omniinfer, https://medium.com/@admin_13769/stable-diffusion-accelerated-up-to-211-2-202b36ac8090)
 
 ### Adoption of OneDiff Community Edition 
