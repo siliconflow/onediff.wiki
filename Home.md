@@ -13,7 +13,7 @@
 (Omniinfer, https://medium.com/@admin_13769/stable-diffusion-accelerated-up-to-211-2-202b36ac8090)
 
 ### twitter
-[onediff on twitter](https://twitter.com/search?q=%22onediff%22&src=typed_query&f=live)
+[onediff related tweet on twitter](https://twitter.com/search?q=%22onediff%22&src=typed_query&f=live)
 
 
 ## Feature stages
