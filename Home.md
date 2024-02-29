@@ -3,10 +3,7 @@
 - Reddit: https://www.reddit.com/search/?q=onediff
 
 ### Feedbacks
-- onediff on twitter
-- onediff on github
-
-> (OneDiff) improves the visual quality of the result, almost halves inference time and the only penalty is a small wait at compilation time. What a great job!
+> "(OneDiff) improves the visual quality of the result, almost halves inference time and the only penalty is a small wait at compilation time. What a great job!" (felixsanz, https://www.felixsanz.dev/articles/ultimate-guide-to-optimizing-stable-diffusion-xl)
 
 ### Feature stages
 **Note: Enterprise Edition contains all the functionality in Community Edition.**
