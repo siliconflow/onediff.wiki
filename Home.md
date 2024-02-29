@@ -3,7 +3,7 @@
 - Reddit: https://www.reddit.com/search/?q=onediff
 
 ## Feedbacks
-### Article
+### Article feedback
 > **(onediff) "improves the visual quality of the result, almost halves inference time and the only penalty is a small wait at compilation time. What a great job!"** 
 
 (felixsanz, https://www.felixsanz.dev/articles/ultimate-guide-to-optimizing-stable-diffusion-xl)
@@ -12,10 +12,10 @@
 
 (Omniinfer, https://medium.com/@admin_13769/stable-diffusion-accelerated-up-to-211-2-202b36ac8090)
 
-### twitter
+### twitter feedback
 [onediff related tweet on twitter](https://twitter.com/search?q=%22onediff%22&src=typed_query&f=live)
 
-### Github
+### Github feedback
 [onediff adoption on GitHub public repository](https://github.com/search?q=%22from+onediff+%22+OR+%22import+onediff+%22+OR+%22+oneflow_compile%22+OR+%22from+onediff.infer_compiler%22+-org%3AOneflow-Inc+-org%3Asiliconflow&type=code)
 
 
