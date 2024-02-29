@@ -1,10 +1,4 @@
 # OneDiff Roadmap
-### News
-- Reddit: https://www.reddit.com/search/?q=onediff
-
-### Feedbacks
-> "(OneDiff) improves the visual quality of the result, almost halves inference time and the only penalty is a small wait at compilation time. What a great job!" (felixsanz, https://www.felixsanz.dev/articles/ultimate-guide-to-optimizing-stable-diffusion-xl)
-
 ### Feature stages
 **Note: Enterprise Edition contains all the functionality in Community Edition.**
 * stable: release for public usage, and has long-term support; 
@@ -25,8 +19,15 @@
 | Models(Video) | SVD(stable Video Diffusion) | stable| beta      | stable| beta|           |            |
 |               | SVD DeepCache                   | stable | beta| stable| beta|           |            |
 
-### Milestones
+### Ongoing Milestones
 - https://github.com/siliconflow/onediff/milestones
+
+### News
+- Reddit: https://www.reddit.com/search/?q=onediff
+
+### Feedbacks
+> (onediff) "improves the visual quality of the result, almost halves inference time and the only penalty is a small wait at compilation time. What a great job!" (felixsanz, https://www.felixsanz.dev/articles/ultimate-guide-to-optimizing-stable-diffusion-xl)
+> (onediff) "achieves a relative speedup of 211.2% compared to Xformers on RTX 3090, and a speedup of 205.6% on RTX 4090."(Omniinfer, https://medium.com/@admin_13769/stable-diffusion-accelerated-up-to-211-2-202b36ac8090)
 
 ### Adoption of OneDiff Community Edition 
 OneDiff Community Edition is trusted by the leading AIGC Tech companies/organizations to power their production.
