@@ -21,7 +21,7 @@ Omniinfer, https://medium.com/@admin_13769/stable-diffusion-accelerated-up-to-21
 |               |                             | HF diffusers |            | ComfyUI   |            | SD web UI |            |
 |---------------|-----------------------------|--------------|------------|-----------|------------|-----------|------------|
 |               |                             | Community    | Enterprise | Community | Enterprise | Community | Enterprise |
-| Models(Image) | SD 1.5                      | stable       | stable     | stable    | stable     | beta          | beta           |
+| Image| SD 1.5                      | stable       | stable     | stable    | stable     | beta          | beta           |
 |               | SD 2.1                      | stable       | stable     | stable    | stable     | beta          | beta          |
 |               | SDXL                        | stable       | stable     | stable    | stable     | beta| beta |
 |               | LoRA                        | stable       | | stable    | | beta|            |
@@ -29,7 +29,7 @@ Omniinfer, https://medium.com/@admin_13769/stable-diffusion-accelerated-up-to-21
 |               | SDXL Turbo                  | stable       |            | stable    |            |           |            |
 |               | LCM                         | stable       |            | stable    |            |           |            |
 |               | SDXL DeepCache                   | stable       | beta | stable    | beta |           |            |
-| Models(Video) | SVD(stable Video Diffusion) | stable| beta      | stable| beta|           |            |
+| Video| SVD(stable Video Diffusion) | stable| beta      | stable| beta|           |            |
 |               | SVD DeepCache                   | stable | beta| stable| beta|           |            |
 
 ## Ongoing Milestones
