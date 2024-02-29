@@ -1,10 +1,12 @@
 # OneDiff Roadmap
-
-### Milestones
-- https://github.com/siliconflow/onediff/milestones
-
 ### News
 - Reddit: https://www.reddit.com/search/?q=onediff
+
+### Feedbacks
+- onediff on twitter
+- onediff on github
+
+> (OneDiff) improves the visual quality of the result, almost halves inference time and the only penalty is a small wait at compilation time. What a great job!
 
 ### Feature stages
 **Note: Enterprise Edition contains all the functionality in Community Edition.**
@@ -25,6 +27,9 @@
 |               | SDXL DeepCache                   | stable       | beta | stable    | beta |           |            |
 | Models(Video) | SVD(stable Video Diffusion) | stable| beta      | stable| beta|           |            |
 |               | SVD DeepCache                   | stable | beta| stable| beta|           |            |
+
+### Milestones
+- https://github.com/siliconflow/onediff/milestones
 
 ### Adoption of OneDiff Community Edition 
 OneDiff Community Edition is trusted by the leading AIGC Tech companies/organizations to power their production.
