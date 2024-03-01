@@ -12,11 +12,12 @@
 
 (Omniinfer, https://medium.com/@admin_13769/stable-diffusion-accelerated-up-to-211-2-202b36ac8090)
 
-#### Reddit news and feedback
-- [onediff related news and feedback on reddit](https://www.reddit.com/search/?q=onediff)
 
 #### twitter feedback
 - [onediff related tweet on twitter](https://twitter.com/search?q=%22onediff%22&src=typed_query&f=live)
+
+#### Reddit news and feedback
+- [onediff related news and feedback on reddit](https://www.reddit.com/search/?q=onediff)
 
 ## Adoptions
 - [Online Playground](https://github.com/siliconflow/onediff/wiki/OneDiff-Online-Playground)
