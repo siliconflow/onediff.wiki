@@ -20,6 +20,8 @@
 - [forks(developers who are trying to enhance onediff)](https://github.com/siliconflow/onediff/forks)
 - [stars(developers who are caring about onediff)](https://github.com/siliconflow/onediff/stargazers)
 
+## Playground
+[Online Playground](https://github.com/siliconflow/onediff/wiki/OneDiff-Online-Playground)
 
 ## Feature stages
 **Note: Enterprise Edition contains all the functionality in Community Edition.**
