@@ -1,4 +1,7 @@
 # OneDiff Roadmap
+## Milestones
+- https://github.com/siliconflow/onediff/milestones
+
 ## Feedbacks
 #### Article feedback
 > **(onediff) "improves the visual quality of the result, almost halves inference time and the only penalty is a small wait at compilation time. What a great job!"** 
@@ -20,9 +23,6 @@
 - [Forks(developers who are trying to enhance onediff)](https://github.com/siliconflow/onediff/forks)
 - [Stars(developers who are caring about onediff)](https://github.com/siliconflow/onediff/stargazers)
 - [Online Playground](https://github.com/siliconflow/onediff/wiki/OneDiff-Online-Playground)
-
-## Ongoing Milestones
-- https://github.com/siliconflow/onediff/milestones
 
 <!--
 ## Adoption of OneDiff Community Edition 
