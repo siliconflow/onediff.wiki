@@ -24,28 +24,6 @@
 ## Ongoing Milestones
 - https://github.com/siliconflow/onediff/milestones
 
-## Feature stages
-**Note: Enterprise Edition contains all the functionality in Community Edition.**
-* stable: release for public usage, and has long-term support; 
-* beta: release for professional usage, and has long-term support; 
-* alpha: early release for expert usage, and is **under active development**; 
-
-|               |                             | HF diffusers |            | ComfyUI   |            | SD web UI |            |
-|---------------|-----------------------------|--------------|------------|-----------|------------|-----------|------------|
-|               |                             | Community    | Enterprise | Community | Enterprise | Community | Enterprise |
-| Image| SD 1.5                      | stable       | stable     | stable    | stable     | beta          | beta           |
-|               | SD 2.1                      | stable       | stable     | stable    | stable     | beta          | beta          |
-|               | SDXL                        | stable       | stable     | stable    | stable     | beta| beta |
-|               | LoRA                        | stable       | | stable    | | beta|            |
-|               | ControlNet                  | stable       |            | stable    |            |           |            |
-|               | SDXL Turbo                  | stable       |            | stable    |            |           |            |
-|               | LCM                         | stable       |            | stable    |            |           |            |
-|               | SDXL DeepCache                   | stable       | beta | stable    | beta |           |            |
-| Video| SVD(stable Video Diffusion) | stable| beta      | stable| beta|           |            |
-|               | SVD DeepCache                   | stable | beta| stable| beta|           |            |
-
-
-
 <!--
 ## Adoption of OneDiff Community Edition 
 OneDiff Community Edition is trusted by the leading AIGC Tech companies/organizations to power their production.
