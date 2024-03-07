@@ -28,7 +28,7 @@
 - [Stars(developers who are caring about onediff)](https://github.com/siliconflow/onediff/stargazers)
 
 ## Adoptions of OneDiff Community Edition 
-OneDiff Community Edition is trusted by the leading AIGC Tech organizations/companies to power their production:
+OneDiff Community Edition is trusted by the pioneering AIGC Tech organizations/companies to power their production:
 - [NetEase Fuxi Lab(网易伏羲)](https://fuxi.163.com/), and [they are also on Github](https://github.com/NetEase-FuXi)
 - [WuJieAI(无界AI)](https://www.wujieai.com/)
 
