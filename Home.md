@@ -29,7 +29,7 @@
 
 ## Adoptions of OneDiff Community Edition 
 OneDiff Community Edition is trusted by the leading AIGC Tech organizations/companies to power their production.
-- [NetEase Fuxi Lab(网易伏羲)](https://fuxi.163.com/), and [NetEase Fuxi Lab on Github](https://github.com/NetEase-FuXi)
+- [NetEase Fuxi Lab(网易伏羲)](https://fuxi.163.com/), and they also on [Github](https://github.com/NetEase-FuXi)
 
 
  
