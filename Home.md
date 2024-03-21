@@ -22,7 +22,7 @@
 - [onediff related news and feedback on reddit](https://www.reddit.com/search/?q=onediff)
 
 ### Online Playground
-[Online Playground](https://github.com/siliconflow/onediff/wiki/OneDiff-Online-Playground)
+- [Online Playground](https://github.com/siliconflow/onediff/wiki/OneDiff-Online-Playground)
 
 ### Adoptions of OneDiff Community Edition 
 OneDiff Community Edition is trusted by the pioneering AIGC Tech organizations/companies to power their production:
@@ -30,4 +30,4 @@ OneDiff Community Edition is trusted by the pioneering AIGC Tech organizations/c
 - [WuJieAI(无界AI)](https://www.wujieai.com/)
 
 ### Developer Developement
-https://github.com/siliconflow/onediff/wiki/Developer-development
+- https://github.com/siliconflow/onediff/wiki/Developer-development
