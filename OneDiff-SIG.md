@@ -7,4 +7,4 @@ Special interest group with blog + demo + report.
 - SIG2: algorithms and algorithms dev tools acceleration
   - ?
 
-one week for SIG1, one week for SIG2. So each topic has two weeks to prepare.
+One week for SIG1, one week for SIG2. So each topic has two weeks to prepare.
