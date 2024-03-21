@@ -1,8 +1,8 @@
 ## Contributors
 - https://github.com/siliconflow/onediff/graphs/contributors
 
-## SIG at OneDiff
-Special interest group with blog + demo + report.
+## SIGs
+Special interest groups with blog + demo + report.
 
 - SIG1: kernels, compiler, runtime
   - ?
