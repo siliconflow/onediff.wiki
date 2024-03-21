@@ -1,8 +1,10 @@
 # SIG at OneDiff
 Tech blog + demo + report.
 
-- kernels, compiler, runtime
+- SIG1: kernels, compiler, runtime
   - ?
 
-- algorithms and algorithms dev tools acceleration
+- SIG2: algorithms and algorithms dev tools acceleration
   - ?
+
+one week for SIG1, one week for SIG2.
