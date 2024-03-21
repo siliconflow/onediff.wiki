@@ -1,12 +1,12 @@
-# OneDiff Community
+## OneDiff Community
 
-## GitHub Community
+### GitHub Community
 - [Stars(developers who are caring about onediff)](https://github.com/siliconflow/onediff/stargazers)
 - [Issues(problems when using onediff and solutions)](https://github.com/siliconflow/onediff/issues)
 - [Github Adoptions(GitHub public repositories which are using onediff)](https://github.com/search?q=%22from+onediff+%22+OR+%22import+onediff+%22+OR+%22+oneflow_compile%22+OR+%22from+onediff.infer_compiler%22+OR+%22OneDiff+integration%22+-org%3AOneflow-Inc+-org%3Asiliconflow+NOT+is%3Afork&type=code)
 - [Forks(developers who are trying to enhance onediff)](https://github.com/siliconflow/onediff/forks)
 
-## Article feedback
+### Article feedback
 > **(onediff) "improves the visual quality of the result, almost halves inference time and the only penalty is a small wait at compilation time. What a great job!"** 
 
 (felixsanz, https://www.felixsanz.dev/articles/ultimate-guide-to-optimizing-stable-diffusion-xl)
@@ -15,16 +15,16 @@
 
 (Omniinfer, https://medium.com/@admin_13769/stable-diffusion-accelerated-up-to-211-2-202b36ac8090)
 
-## twitter feedback
+### twitter feedback
 - [onediff related tweet on twitter](https://twitter.com/search?q=%22onediff%22&src=typed_query&f=live)
 
-## Reddit news and feedback
+### Reddit news and feedback
 - [onediff related news and feedback on reddit](https://www.reddit.com/search/?q=onediff)
 
-## Online Playground
+### Online Playground
 [Online Playground](https://github.com/siliconflow/onediff/wiki/OneDiff-Online-Playground)
 
-## Adoptions of OneDiff Community Edition 
+### Adoptions of OneDiff Community Edition 
 OneDiff Community Edition is trusted by the pioneering AIGC Tech organizations/companies to power their production:
 - [NetEase Fuxi Lab(网易伏羲)](https://fuxi.163.com/), and [they are also on Github](https://github.com/NetEase-FuXi)
 - [WuJieAI(无界AI)](https://www.wujieai.com/)
