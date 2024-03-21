@@ -1,5 +1,5 @@
 # SIG at OneDiff
-Tech blog + demo + report.
+Special interest group with blog + demo + report.
 
 - SIG1: kernels, compiler, runtime
   - ?
