@@ -3,7 +3,7 @@
 ### GitHub status
 - <a href="https://github.com/siliconflow/onediff/stargazers"><img src="https://img.shields.io/github/stars/siliconflow/onediff?style=social"></a>
 - [Issues(problems when using onediff and solutions)](https://github.com/siliconflow/onediff/issues)
-- [Github Adoptions(GitHub public repositories which are using onediff)](https://github.com/search?q=%22from+onediff+%22+OR+%22import+onediff+%22+OR+%22+oneflow_compile%22+OR+%22from+onediff.infer_compiler%22+OR+%22OneDiff+integration%22+-org%3AOneflow-Inc+-org%3Asiliconflow+NOT+is%3Afork&type=code)
+- [Adoptions(public repositories which are using onediff)](https://github.com/search?q=%22from+onediff+%22+OR+%22import+onediff+%22+OR+%22+oneflow_compile%22+OR+%22from+onediff.infer_compiler%22+OR+%22OneDiff+integration%22+-org%3AOneflow-Inc+-org%3Asiliconflow+NOT+is%3Afork&type=code)
 
 ### Feedbacks
 #### Article feedback
