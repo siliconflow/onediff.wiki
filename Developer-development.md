@@ -5,7 +5,7 @@
 Special interest groups with blog + demo + report.
 
 - SIG1: kernels, compiler, runtime, server
-  - triton (+ torch.compile) @chengzeyi
+  - openai triton (+ torch.compile) @chengzeyi
 - SIG2: algorithms and algorithms dev tools acceleration
   - Quality eval @lixiang007666
 
