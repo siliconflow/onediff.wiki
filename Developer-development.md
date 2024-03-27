@@ -8,8 +8,9 @@ Special interest groups with blog + demo + report.
   - openai triton (+ torch.compile) @chengzeyi
 - SIG2: algorithms and algorithms dev tools acceleration
   - Model IDEs
-   - ComfyUI
-   - HF diffusers
-   - SD Web UI
+    - ComfyUI
+    - HF diffusers
+    - SD Web UI
   - Quality eval @lixiang007666
+
 One week for SIG1, one week for SIG2. So each topic has two weeks to prepare.
