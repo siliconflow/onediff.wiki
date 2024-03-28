@@ -6,7 +6,7 @@
 - [Adoptions(public repositories which are using onediff)](https://github.com/search?q=%22from+onediff+%22+OR+%22import+onediff+%22+OR+%22+oneflow_compile%22+OR+%22from+onediff.infer_compiler%22+OR+%22OneDiff+integration%22+-org%3AOneflow-Inc+-org%3Asiliconflow+NOT+is%3Afork&type=code)
 
 ### Feedbacks
-#### Article feedback
+#### Article feedback in English
 > **(onediff) "improves the visual quality of the result, almost halves inference time and the only penalty is a small wait at compilation time. What a great job!"** 
 
 (felixsanz, https://www.felixsanz.dev/articles/ultimate-guide-to-optimizing-stable-diffusion-xl)
@@ -14,6 +14,9 @@
 > **(onediff) "achieves a relative speedup of 211.2% compared to Xformers on RTX 3090, and a speedup of 205.6% on RTX 4090."**
 
 (Omniinfer, https://medium.com/@admin_13769/stable-diffusion-accelerated-up-to-211-2-202b36ac8090)
+
+#### Article feedback in Chinese
+- [OneDiff加速“图生生”，解锁电商AI图像处理新范式](https://mp.weixin.qq.com/s/RvfeNOIbhBbp7vk9O0PaTg)
 
 #### twitter feedback
 - [onediff related tweet on twitter](https://twitter.com/search?q=%22onediff%22&src=typed_query&f=live)
