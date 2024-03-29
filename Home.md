@@ -34,3 +34,7 @@ OneDiff Community Edition is trusted by the pioneering AIGC Tech organizations/c
 
 ### Developer Developement
 - https://github.com/siliconflow/onediff/wiki/Developer-development
+- Thanks to our contributors:
+<a href="https://github.com/siliconflow/onediff/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=siliconflow/onediff" />
+</a>
