@@ -33,9 +33,9 @@ OneDiff Community Edition is trusted by the pioneering AIGC Tech organizations/c
 - [NetEase Fuxi Lab(网易伏羲)](https://fuxi.163.com/), and [they are also on Github](https://github.com/NetEase-FuXi)
 - [WuJieAI(无界AI)](https://www.wujieai.com/)
 
-20+ more AIGC organizations/companies have deployed the Community Edition and established technical connections with OneDiff team.
+**20+ more AIGC organizations/companies** have deployed the Community Edition and established technical connections with OneDiff team.
 
-### Developer Developement
+### Developer Development
 - https://github.com/siliconflow/onediff/wiki/Developer-development
 - Thanks to our contributors:
 <a href="https://github.com/siliconflow/onediff/graphs/contributors">
