@@ -1,4 +1,4 @@
-## Compatibility with CUDA Compute capability (version)
+## Compatibility with CUDA compute capability (version)
 OneDiff supports acceleration for Compute capability (version) >= 8.0(mainly Ampere and Ada Lovelace architecture such as RTX 3090, RTX 4090, A10, and A100).
 
 <img width="970" alt="image" src="https://github.com/siliconflow/onediff/assets/3468789/0d8a66cf-7b28-42a8-9b76-afe26b7cc16d">
