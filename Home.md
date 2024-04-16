@@ -18,6 +18,7 @@
 #### Article feedback in Chinese
 - [OneDiff加速“图生生”，解锁电商AI图像处理新范式](https://mp.weixin.qq.com/s/RvfeNOIbhBbp7vk9O0PaTg)
 - [百万用户通话新风潮：仅需50秒，无界AI让彩铃变身短视频](https://mp.weixin.qq.com/s/c4y8SHKx8KZwcNmkzAC4Aw)
+- [Stable Diffusion XL优化终极指南](https://mp.weixin.qq.com/s/IW4ySm9g3-ICDzahWC7uhQ)
 
 #### twitter feedback
 - [onediff related tweet on twitter](https://twitter.com/search?q=%22onediff%22&src=typed_query&f=live)
