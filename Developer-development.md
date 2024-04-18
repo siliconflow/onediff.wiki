@@ -1,4 +1,4 @@
-## Onediff Team
+## OneDiff Team
 Providing solutions for "impossible computation problems" for generative vision models, thus bridging the gap from research to production.
 
 ## Contributors
