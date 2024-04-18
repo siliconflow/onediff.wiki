@@ -1,4 +1,4 @@
-## onediff team
+## Onediff Team
 Generative vision model from research to production.
 
 ## Contributors
