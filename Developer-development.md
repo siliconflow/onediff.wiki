@@ -1,3 +1,6 @@
+## onediff team
+Generative vision model from research to production.
+
 ## Contributors
 - https://github.com/siliconflow/onediff/graphs/contributors
 
