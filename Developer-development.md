@@ -1,5 +1,5 @@
 ## Onediff Team
-Provides solutions for "impossible computation problems" for Generative Vision models, thus bridging the Gap from Research to Production.
+Providing solutions for "impossible computation problems" for generative vision models, thus bridging the gap from research to production.
 
 ## Contributors
 - https://github.com/siliconflow/onediff/graphs/contributors
