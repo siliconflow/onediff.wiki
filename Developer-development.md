@@ -19,8 +19,6 @@ Providing solutions for "impossible computation problems" for generative vision 
   - build&ci [jackalcooper](https://github.com/jackalcooper) [doombeaker](https://github.com/doombeaker)
 - SIG3: release, deployment, communication
   - [strint](https://github.com/strint) [jackalcooper](https://github.com/jackalcooper) [doombeaker](https://github.com/doombeaker)
-  
-One week for SIG1, one week for SIG2. So each topic has two weeks to prepare.
 
 ## Contributors
 - https://github.com/siliconflow/onediff/graphs/contributors
