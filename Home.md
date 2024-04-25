@@ -37,14 +37,8 @@ OneDiff Community Edition is trusted by the pioneering AIGC Tech organizations/c
 
 **20+ more AIGC organizations/companies** have deployed the Community Edition and established technical connections with OneDiff team.
 
-
 ### Contributors
 OneDiff is trying to provide solutions for "impossible computation problems" for generative vision models, thus bridging the gap from research to production.
-
-Thanks to our contributors:
-<a href="https://github.com/siliconflow/onediff/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=siliconflow/onediff" />
-</a>
 
 - SIG1: algorithms and algorithms dev tools
   - Model IDEs
@@ -80,3 +74,8 @@ Thanks to our contributors:
     - <a href="https://github.com/siliconflow/onediff/labels/sig-build-and-ci" target="_blank"><img src="https://img.shields.io/github/issues/siliconflow/onediff/sig-build-and-ci"></a>
     - <a href="https://github.com/siliconflow/onediff/labels/sig-build-and-ci" target="_blank"><img src="https://img.shields.io/github/issues-closed/siliconflow/onediff/sig-build-and-ci?color=blue"></a>
 - SIG3: release, deployment, communication
+
+Thanks to our contributors:
+<a href="https://github.com/siliconflow/onediff/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=siliconflow/onediff" />
+</a>
