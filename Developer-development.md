@@ -38,3 +38,4 @@ Providing solutions for "impossible computation problems" for generative vision 
   - build&ci
     - <a href="https://github.com/siliconflow/onediff/labels/sig-build-and-ci" target="_blank"><img src="https://img.shields.io/github/issues/siliconflow/onediff/sig-build-and-ci"></a>
     - <a href="https://github.com/siliconflow/onediff/labels/sig-build-and-ci" target="_blank"><img src="https://img.shields.io/github/issues-closed/siliconflow/onediff/sig-build-and-ci?color=blue"></a>
+- SIG3: release, deployment, communication
