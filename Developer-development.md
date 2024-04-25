@@ -8,11 +8,11 @@ Providing solutions for "impossible computation problems" for generative vision 
 Special interest groups with blog + demo + report.
 
 - SIG1: kernels, compiler, runtime, service
-  - openai triton (+ torch.compile) @chengzeyi
+  - 
 - SIG2: algorithms and algorithms dev tools acceleration
   - Model IDEs
-    - ComfyUI
     - HF diffusers
+    - ComfyUI @[ccssu](https://github.com/ccssu) @doombeaker
     - SD Web UI
   - Quality eval @lixiang007666
 
