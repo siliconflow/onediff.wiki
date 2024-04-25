@@ -38,8 +38,8 @@ OneDiff Community Edition is trusted by the pioneering AIGC Tech organizations/c
 **20+ more AIGC organizations/companies** have deployed the Community Edition and established technical connections with OneDiff team.
 
 
-### OneDiff contributors
-Providing solutions for "impossible computation problems" for generative vision models, thus bridging the gap from research to production.
+### Contributors
+OneDiff is trying to provide solutions for "impossible computation problems" for generative vision models, thus bridging the gap from research to production.
 
 Thanks to our contributors:
 <a href="https://github.com/siliconflow/onediff/graphs/contributors">
