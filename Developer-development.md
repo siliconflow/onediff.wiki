@@ -9,7 +9,7 @@ Providing solutions for "impossible computation problems" for generative vision 
 - SIG1: algorithms and algorithms dev tools
   - Model IDEs [doombeaker](https://github.com/doombeaker)
     - HF diffusers (onediffx) [clackhan](https://github.com/clackhan) [strint](https://github.com/strint) [chengzeyi](https://github.com/chengzeyi)
-    - ComfyUI [ccssu](https://github.com/ccssu) [doombeaker](https://github.com/doombeaker)[lixiang007666](https://github.com/lixiang007666)
+    - ComfyUI [ccssu](https://github.com/ccssu) [doombeaker](https://github.com/doombeaker) [lixiang007666](https://github.com/lixiang007666)
     - SD Web UI [marigold](https://github.com/marigoold) [ccssu](https://github.com/ccssu)
   - Quantization and Enterprise Edition [hjchen2](https://github.com/hjchen2) [clackhan](https://github.com/clackhan) [doombeaker](https://github.com/doombeaker)
   - Quality evaluation [lixiang007666](https://github.com/lixiang007666)
