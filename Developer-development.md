@@ -18,11 +18,11 @@ Members of the SIG are also providing on-call support for the corresponding area
     - SD Web UI [marigold](https://github.com/marigoold) [ccssu](https://github.com/ccssu)
   - Quantization [hjchen2](https://github.com/hjchen2) [clackhan](https://github.com/clackhan)
   - Quality evaluation [lixiang007666](https://github.com/lixiang007666)
-- SIG2: kernel and runtime, compiler and build
+- SIG2: kernel&runtime, compiler and build&ci
   - kernel and runtime [hjchen2](https://github.com/hjchen2) [chengzeyi](https://github.com/chengzeyi) [clackhan](https://github.com/clackhan)
   - compiler [strint](https://github.com/strint) [jackalcooper](https://github.com/jackalcooper) [chengzeyi](https://github.com/chengzeyi)
-  - build and CI [jackalcooper](https://github.com/jackalcooper) [doombeaker](https://github.com/doombeaker)
-- SIG3: release, deployment，communication
+  - build&ci [jackalcooper](https://github.com/jackalcooper) [doombeaker](https://github.com/doombeaker)
+- SIG3: release, deployment, communication
   - [strint](https://github.com/strint) [jackalcooper](https://github.com/jackalcooper) [doombeaker](https://github.com/doombeaker)
   
 One week for SIG1, one week for SIG2. So each topic has two weeks to prepare.
