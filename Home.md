@@ -1,5 +1,12 @@
 ## OneDiff Community and Feedback
 
+### Developer Development
+- https://github.com/siliconflow/onediff/wiki/Developer-development
+- Thanks to our contributors:
+<a href="https://github.com/siliconflow/onediff/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=siliconflow/onediff" />
+</a>
+
 ### Status
 - <a href="https://github.com/siliconflow/onediff/stargazers"><img src="https://img.shields.io/github/stars/siliconflow/onediff?style=social"></a>
 - [Issues(problems when using onediff and solutions)](https://github.com/siliconflow/onediff/issues)
@@ -36,10 +43,3 @@ OneDiff Community Edition is trusted by the pioneering AIGC Tech organizations/c
 - [WuJieAI(无界AI)](https://www.wujieai.com/)
 
 **20+ more AIGC organizations/companies** have deployed the Community Edition and established technical connections with OneDiff team.
-
-### Developer Development
-- https://github.com/siliconflow/onediff/wiki/Developer-development
-- Thanks to our contributors:
-<a href="https://github.com/siliconflow/onediff/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=siliconflow/onediff" />
-</a>
