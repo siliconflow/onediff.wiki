@@ -13,6 +13,7 @@ Providing solutions for "impossible computation problems" for generative vision 
     - SD Web UI [marigold](https://github.com/marigoold) [ccssu](https://github.com/ccssu)
   - Quantization and Enterprise Edition [hjchen2](https://github.com/hjchen2) [clackhan](https://github.com/clackhan) [doombeaker](https://github.com/doombeaker)
   - Quality evaluation [lixiang007666](https://github.com/lixiang007666)
+  - Optimization algorithms [clackhan](https://github.com/clackhan) 
 - SIG2: kernel&runtime, compiler and build&ci
   - kernel and runtime [hjchen2](https://github.com/hjchen2) [chengzeyi](https://github.com/chengzeyi) [clackhan](https://github.com/clackhan)
   - compiler [strint](https://github.com/strint) [jackalcooper](https://github.com/jackalcooper) [chengzeyi](https://github.com/chengzeyi)
