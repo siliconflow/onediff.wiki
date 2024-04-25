@@ -10,23 +10,32 @@ Providing solutions for "impossible computation problems" for generative vision 
   - Model IDEs [doombeaker](https://github.com/doombeaker)
     - HF diffusers (onediffx)[clackhan](https://github.com/clackhan) [strint](https://github.com/strint) [chengzeyi](https://github.com/chengzeyi)
       - <a href="https://github.com/siliconflow/onediff/labels/sig-hfdiffusers" target="_blank"><img src="https://img.shields.io/github/issues/siliconflow/onediff/sig-hfdiffusers"></a>
+      - <a href="https://github.com/siliconflow/onediff/labels/sig-hfdiffusers" target="_blank"><img src="https://img.shields.io/github/issues-closed/siliconflow/onediff/sig-hfdiffusers"></a>
     - ComfyUI [ccssu](https://github.com/ccssu) [doombeaker](https://github.com/doombeaker) [lixiang007666](https://github.com/lixiang007666)
       - <a href="https://github.com/siliconflow/onediff/labels/sig-comfyui" target="_blank"><img src="https://img.shields.io/github/issues/siliconflow/onediff/sig-comfyui"></a>
+      - <a href="https://github.com/siliconflow/onediff/labels/sig-comfyui" target="_blank"><img src="https://img.shields.io/github/issues-closed/siliconflow/onediff/sig-comfyui"></a>
     - SD Web UI [marigold](https://github.com/marigoold) [ccssu](https://github.com/ccssu)
       - <a href="https://github.com/siliconflow/onediff/labels/sig-sdwebui" target="_blank"><img src="https://img.shields.io/github/issues/siliconflow/onediff/sig-sdwebui"></a>
+      - <a href="https://github.com/siliconflow/onediff/labels/sig-sdwebui" target="_blank"><img src="https://img.shields.io/github/issues-closed/siliconflow/onediff/sig-sdwebui"></a>
   - Quantization and Enterprise Edition [hjchen2](https://github.com/hjchen2) [clackhan](https://github.com/clackhan) [doombeaker](https://github.com/doombeaker)
       - <a href="https://github.com/siliconflow/onediff/labels/sig-quantization" target="_blank"><img src="https://img.shields.io/github/issues/siliconflow/onediff/sig-quantization"></a>
+      - <a href="https://github.com/siliconflow/onediff/labels/sig-quantization" target="_blank"><img src="https://img.shields.io/github/issues-closed/siliconflow/onediff/sig-quantization"></a>
   - Quality evaluation [lixiang007666](https://github.com/lixiang007666)
       - <a href="https://github.com/siliconflow/onediff/labels/sig-quality" target="_blank"><img src="https://img.shields.io/github/issues/siliconflow/onediff/sig-quality"></a>
+      - <a href="https://github.com/siliconflow/onediff/labels/sig-quality" target="_blank"><img src="https://img.shields.io/github/issues-closed/siliconflow/onediff/sig-quality"></a>
   - Optimization algorithms [clackhan](https://github.com/clackhan) [lixiang007666](https://github.com/lixiang007666)
     - <a href="https://github.com/siliconflow/onediff/labels/sig-optimzation-alg" target="_blank"><img src="https://img.shields.io/github/issues/siliconflow/onediff/sig-optimzation-alg"></a>
+    - <a href="https://github.com/siliconflow/onediff/labels/sig-optimzation-alg" target="_blank"><img src="https://img.shields.io/github/issues-closed/siliconflow/onediff/sig-optimzation-alg"></a>
 - SIG2: kernel&runtime, compiler and build&ci
   - kernel and runtime [hjchen2](https://github.com/hjchen2) [chengzeyi](https://github.com/chengzeyi) [clackhan](https://github.com/clackhan)
     - <a href="https://github.com/siliconflow/onediff/labels/sig-kernel-and-runtime" target="_blank"><img src="https://img.shields.io/github/issues/siliconflow/onediff/sig-kernel-and-runtime"></a>
+    - <a href="https://github.com/siliconflow/onediff/labels/sig-kernel-and-runtime" target="_blank"><img src="https://img.shields.io/github/issues-closed/siliconflow/onediff/sig-kernel-and-runtime"></a>
   - compiler [strint](https://github.com/strint) [jackalcooper](https://github.com/jackalcooper) [chengzeyi](https://github.com/chengzeyi)
     - <a href="https://github.com/siliconflow/onediff/labels/sig-compiler" target="_blank"><img src="https://img.shields.io/github/issues/siliconflow/onediff/sig-compiler"></a>
+    - <a href="https://github.com/siliconflow/onediff/labels/sig-compiler" target="_blank"><img src="https://img.shields.io/github/issues-closed/siliconflow/onediff/sig-compiler"></a>
   - build&ci [jackalcooper](https://github.com/jackalcooper) [doombeaker](https://github.com/doombeaker)
     - <a href="https://github.com/siliconflow/onediff/labels/sig-build-and-ci" target="_blank"><img src="https://img.shields.io/github/issues/siliconflow/onediff/sig-build-and-ci"></a>
+    - <a href="https://github.com/siliconflow/onediff/labels/sig-build-and-ci" target="_blank"><img src="https://img.shields.io/github/issues-closed/siliconflow/onediff/sig-build-and-ci"></a>
 - SIG3: release, deployment, communication
   - [strint](https://github.com/strint) [jackalcooper](https://github.com/jackalcooper) [doombeaker](https://github.com/doombeaker)
 
