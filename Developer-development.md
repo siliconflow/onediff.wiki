@@ -1,9 +1,6 @@
 ## OneDiff Team
 Providing solutions for "impossible computation problems" for generative vision models, thus bridging the gap from research to production.
 
-## Contributors
-- https://github.com/siliconflow/onediff/graphs/contributors
-
 ## SIGs and On-call
 （**Special interest groups** and **On-call assignment**）.
 
@@ -26,3 +23,6 @@ Members of the SIG are also providing on-call support for the corresponding area
   - [strint](https://github.com/strint) [jackalcooper](https://github.com/jackalcooper) [doombeaker](https://github.com/doombeaker)
   
 One week for SIG1, one week for SIG2. So each topic has two weeks to prepare.
+
+## Contributors
+- https://github.com/siliconflow/onediff/graphs/contributors
