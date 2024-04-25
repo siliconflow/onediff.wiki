@@ -26,6 +26,9 @@ Providing solutions for "impossible computation problems" for generative vision 
   - Optimization algorithms [clackhan](https://github.com/clackhan) [lixiang007666](https://github.com/lixiang007666)
     - <a href="https://github.com/siliconflow/onediff/labels/sig-optimzation-alg" target="_blank"><img src="https://img.shields.io/github/issues/siliconflow/onediff/sig-optimzation-alg"></a>
     - <a href="https://github.com/siliconflow/onediff/labels/sig-optimzation-alg" target="_blank"><img src="https://img.shields.io/github/issues-closed/siliconflow/onediff/sig-optimzation-alg"></a>
+  - New algorithm 
+    - <a href="https://github.com/siliconflow/onediff/labels/sig-new-alg" target="_blank"><img src="https://img.shields.io/github/issues/siliconflow/onediff/sig-new-alg"></a>
+    - <a href="https://github.com/siliconflow/onediff/labels/sig-new-alg" target="_blank"><img src="https://img.shields.io/github/issues-closed/siliconflow/onediff/sig-new-alg"></a>
 - SIG2: kernel&runtime, compiler and build&ci
   - kernel and runtime [hjchen2](https://github.com/hjchen2) [chengzeyi](https://github.com/chengzeyi) [clackhan](https://github.com/clackhan)
     - <a href="https://github.com/siliconflow/onediff/labels/sig-kernel-and-runtime" target="_blank"><img src="https://img.shields.io/github/issues/siliconflow/onediff/sig-kernel-and-runtime"></a>
