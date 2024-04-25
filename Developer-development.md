@@ -4,7 +4,7 @@ Providing solutions for "impossible computation problems" for generative vision 
 ## SIGs and On-call
 **Special interest groups**: SIG is actively developing the technology and documentation for the relevant topic. 
 
-**On-call assignment**Members of the SIG are also providing on-call support for the corresponding area.
+**On-call assignment**: Members of the SIG are also providing on-call support for the corresponding area.
 
 - SIG1: algorithms and algorithms dev tools
   - Model IDEs [doombeaker](https://github.com/doombeaker)
