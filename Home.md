@@ -40,6 +40,9 @@ OneDiff Community Edition is trusted by the pioneering AIGC Tech organizations/c
 ### Contributors
 OneDiff is trying to provide solutions for "impossible computation problems" for generative vision models, thus bridging the gap from research to production.
 
+#### Special Interest Groups(SIG) and Related Issues
+All community issues: <a href="https://github.com/siliconflow/onediff/issues?q=is%3Aopen+is%3Aissue"><img src="https://img.shields.io/github/issues/siliconflow/onediff"></a> <a href="https://github.com/siliconflow/onediff/issues?q=is%3Aissue+is%3Aclosed"><img src="https://img.shields.io/github/issues-closed/siliconflow/onediff?color=blue"></a>
+
 - SIG1: algorithms and algorithms dev tools
   - Model IDEs
     - HF diffusers (onediffx)
