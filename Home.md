@@ -40,7 +40,13 @@ OneDiff Community Edition is trusted by the pioneering AIGC Tech organizations/c
 ### Contributors
 OneDiff is trying to provide solutions for "impossible computation problems" for generative vision models, thus bridging the gap from research to production.
 
-#### Special Interest Groups(SIGs) and Related Issues
+Thanks to our contributors:
+
+<a href="https://github.com/siliconflow/onediff/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=siliconflow/onediff" />
+</a>
+
+### Special Interest Groups(SIGs) and Related Issues
 All community issues: <a href="https://github.com/siliconflow/onediff/issues?q=is%3Aopen+is%3Aissue"><img src="https://img.shields.io/github/issues/siliconflow/onediff"></a> <a href="https://github.com/siliconflow/onediff/issues?q=is%3Aissue+is%3Aclosed"><img src="https://img.shields.io/github/issues-closed/siliconflow/onediff?color=blue"></a>
 
 - SIG1: algorithms and algorithms dev tools
@@ -77,8 +83,3 @@ All community issues: <a href="https://github.com/siliconflow/onediff/issues?q=i
     - <a href="https://github.com/siliconflow/onediff/labels/sig-build-and-ci" target="_blank"><img src="https://img.shields.io/github/issues/siliconflow/onediff/sig-build-and-ci"></a>
     - <a href="https://github.com/siliconflow/onediff/labels/sig-build-and-ci" target="_blank"><img src="https://img.shields.io/github/issues-closed/siliconflow/onediff/sig-build-and-ci?color=blue"></a>
 - SIG3: release, deployment, communication
-
-Thanks to our contributors:
-<a href="https://github.com/siliconflow/onediff/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=siliconflow/onediff" />
-</a>
