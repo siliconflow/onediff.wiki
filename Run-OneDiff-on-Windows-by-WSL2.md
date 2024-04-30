@@ -41,6 +41,8 @@ After successful execution, the result will look like this:<br>
 >**_NOTE:_**If you run into such a problem `` Prompt when WSL2 starts: The referenced object type does not support the attempted operation``Here are some things you can try\
 https://github.com/microsoft/WSL/issues/4177#issuecomment-1429113508 
 
+## 2. Install OneDiff
+
 After you have set up the Ubuntu system, the subsequent steps are exactly the same as installing and using OneDiff on Linux. For detailed steps, please refer to [URL](#reference) below.
 ![image-1](https://github.com/siliconflow/onediff/assets/117806079/fd5b1f80-5da2-4b90-aad3-497870281065)
 
