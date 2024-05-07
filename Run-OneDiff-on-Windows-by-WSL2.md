@@ -5,38 +5,36 @@ If you have NVIDIA GPU driver installed locally, then you can use it directly in
 ``` 
 wsl --install
 ```
-After successful execution, the result will look like this:
-![image](https://github.com/siliconflow/onediff/assets/117806079/7b380492-42a3-44c0-bb44-2ce348e8b3ca)
+After successful execution, the result will look like this:\
+![image](https://github.com/siliconflow/onediff/assets/117806079/48af3a08-7634-4faa-a73c-9ec912ea302c)
 
 2、Enable the Linux subsystem with administrator privileges using the following command:
 ``` 
 dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
 ```
-After successful execution, the result will look like this:
-![image-6](https://github.com/siliconflow/onediff/assets/117806079/b9a8eff5-cd49-407d-a6f9-73069d6829d2)
+After successful execution, the result will look like this:\
+![image](https://github.com/siliconflow/onediff/assets/117806079/8ff41b45-af55-44f5-a7be-2a60b52f9c0e)
 
 3、Enable the Virtual Machine feature with administrator privileges using the following command:
 ``` 
 dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart
 ```
-After successful execution, the result will look like this:
-![image-2](https://github.com/siliconflow/onediff/assets/117806079/843f1b9b-ead8-4274-af0b-7262b77196de)
+After successful execution, the result will look like this:\
+![image](https://github.com/siliconflow/onediff/assets/117806079/6c70a25f-05fb-4570-b995-147aae3daecb)
 
 4、Set the default version of WSL to 2 with administrator privileges using the following command:
 ``` 
 wsl --set-default-version 2
 ```
 After successful execution, the result will look like this:<br>
-![image-3](https://github.com/siliconflow/onediff/assets/117806079/387910d2-4d15-46bf-a3da-f1761909c50f)
+![image](https://github.com/siliconflow/onediff/assets/117806079/0ba5052d-641b-42ce-91f2-3d13b0673096)
 
 5、After restarting the computer, you can download the Ubuntu system from the Microsoft Store as shown below:
-![image-4](https://github.com/siliconflow/onediff/assets/117806079/0fa4e4b7-b2d3-46ef-a903-0d4fac563554)
-
+![image](https://github.com/siliconflow/onediff/assets/117806079/988480c6-cc8a-4e0f-b332-8c8009224d48)
 
 6、Next, you can open the Ubuntu system as shown in the following image:
-![image-5](https://github.com/siliconflow/onediff/assets/117806079/9df02479-ec3c-40b1-a375-cb47e85bb86d)
+![image](https://github.com/siliconflow/onediff/assets/117806079/e046236f-fc41-4eb2-ba71-1081abd18083)
 ![image-7](https://github.com/siliconflow/onediff/assets/117806079/8dde1fcb-0dff-425b-b7b2-84033801da41)
-
 
 >**_NOTE:_**If you run into such a problem `` Prompt when WSL2 starts: The referenced object type does not support the attempted operation``Here are some things you can try\
 https://github.com/microsoft/WSL/issues/4177#issuecomment-1429113508 
