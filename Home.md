@@ -39,7 +39,7 @@ OneDiff Community Edition is trusted by the pioneering AIGC Tech organizations/c
 **20+ more AIGC organizations/companies** have deployed the Community Edition and established technical connections with OneDiff team.
 
 ### Contributors
-OneDiff is trying to provide acceleration solutions that meet practical standards for inference in generative vision models, thereby enabling high-quality models from research environments to be deployed in production environments.
+OneDiff is trying to provide real-time inference for generative vision models, thus enabling high-quality models from research environments to be deployed in production environments.
 
 Thanks to our contributors:
 
