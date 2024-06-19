@@ -4,6 +4,7 @@
 - <a href="https://github.com/siliconflow/onediff/stargazers"><img src="https://img.shields.io/github/stars/siliconflow/onediff?style=social"></a>
 - <a href="https://github.com/siliconflow/onediff/issues?q=is%3Aopen+is%3Aissue"><img src="https://img.shields.io/github/issues/siliconflow/onediff"></a> <a href="https://github.com/siliconflow/onediff/issues?q=is%3Aissue+is%3Aclosed"><img src="https://img.shields.io/github/issues-closed/siliconflow/onediff?color=blue"></a>
 - Discord [![](https://dcbadge.vercel.app/api/server/RKJTjZMcPQ?style=square)](https://discord.gg/RKJTjZMcPQ)
+- 30+ more AIGC organizations/companies
 - [Adoptions(public repositories which are using onediff)](https://github.com/search?q=%22from+onediff+%22+OR+%22import+onediff+%22+OR+%22+oneflow_compile%22+OR+%22from+onediff.infer_compiler%22+OR+%22OneDiff+integration%22+-org%3AOneflow-Inc+-org%3Asiliconflow+NOT+is%3Afork&type=code)
 
 ### Feedbacks
@@ -36,7 +37,7 @@ OneDiff Community Edition is trusted by the pioneering AIGC Tech organizations/c
 - [NetEase Fuxi Lab(网易伏羲)](https://fuxi.163.com/), and [they are also on Github](https://github.com/NetEase-FuXi)
 - [WuJieAI(无界AI)](https://www.wujieai.com/)
 
-**20+ more AIGC organizations/companies** have deployed the Community Edition and established technical connections with OneDiff team.
+**30+ more AIGC organizations/companies** have deployed the Community Edition and established technical connections with OneDiff team.
 
 ### Contributors
 OneDiff is trying to provide real-time inference for generative vision models, thus enabling high-quality models from research environments to be deployed in production environments.
