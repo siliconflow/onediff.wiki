@@ -7,7 +7,7 @@
 - 30+ more AIGC organizations/companies
 - [Adoptions(public repositories which are using onediff)](https://github.com/search?q=%22from+onediff+%22+OR+%22import+onediff+%22+OR+%22+oneflow_compile%22+OR+%22from+onediff.infer_compiler%22+OR+%22OneDiff+integration%22++OR+%22onediffx%22+-org%3AOneflow-Inc+-org%3Asiliconflow+NOT+is%3Afork&type=code)
 
-## Performance Report in English
+## Performance Report
 ### felixsanz
 https://www.felixsanz.dev/articles/ultimate-guide-to-optimizing-stable-diffusion-xl
 > (onediff) "improves the visual quality of the result, almost halves inference time and the only penalty is a small wait at compilation time. What a great job!" 
