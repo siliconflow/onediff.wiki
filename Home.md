@@ -4,7 +4,7 @@
 - <a href="https://github.com/siliconflow/onediff/issues?q=is%3Aopen+is%3Aissue"><img src="https://img.shields.io/github/issues/siliconflow/onediff"></a> <a href="https://github.com/siliconflow/onediff/issues?q=is%3Aissue+is%3Aclosed"><img src="https://img.shields.io/github/issues-closed/siliconflow/onediff?color=blue"></a>
 - Discord [![](https://dcbadge.vercel.app/api/server/RKJTjZMcPQ?style=square)](https://discord.gg/RKJTjZMcPQ)
 - 30+ more AIGC organizations/companies
-- [Adoptions(public repositories which are using onediff)](https://github.com/search?q=%22from+onediff+%22+OR+%22import+onediff+%22+OR+%22+oneflow_compile%22+OR+%22from+onediff.infer_compiler%22+OR+%22OneDiff+integration%22++OR+%22onediffx%22+-org%3AOneflow-Inc+-org%3Asiliconflow+NOT+is%3Afork&type=code)
+- [Adoptions(public repositories which are using onediff)](https://github.com/search?q=%22from+onediff+%22+OR+%22import+onediff+%22+OR+%22+oneflow_compile%22+OR+%22from+onediff.infer_compiler%22+OR+%22OneDiff+integration%22++OR+%22from+onediffx%22+-org%3AOneflow-Inc+-org%3Asiliconflow+NOT+is%3Afork&type=code)
 
 ## Performance Report
 ### felixsanz
