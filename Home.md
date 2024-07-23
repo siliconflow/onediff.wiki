@@ -1,5 +1,4 @@
-# OneDiff Community and Feedback
-
+# OneDiff Community
 ## Status
 - <a href="https://github.com/siliconflow/onediff/stargazers"><img src="https://img.shields.io/github/stars/siliconflow/onediff?style=social"></a>
 - <a href="https://github.com/siliconflow/onediff/issues?q=is%3Aopen+is%3Aissue"><img src="https://img.shields.io/github/issues/siliconflow/onediff"></a> <a href="https://github.com/siliconflow/onediff/issues?q=is%3Aissue+is%3Aclosed"><img src="https://img.shields.io/github/issues-closed/siliconflow/onediff?color=blue"></a>
