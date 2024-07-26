@@ -72,11 +72,3 @@ All community issues: <a href="https://github.com/siliconflow/onediff/issues?q=i
     - <a href="https://github.com/siliconflow/onediff/labels/sig-build-and-ci" target="_blank"><img src="https://img.shields.io/github/issues/siliconflow/onediff/sig-build-and-ci"></a>
     - <a href="https://github.com/siliconflow/onediff/labels/sig-build-and-ci" target="_blank"><img src="https://img.shields.io/github/issues-closed/siliconflow/onediff/sig-build-and-ci?color=blue"></a>
 
-## Contributors
-OneDiff is trying to provide real-time inference for generative vision models, thus enabling high-quality models from research environments to be deployed in production environments.
-
-Thanks to our contributors:
-
-<a href="https://github.com/siliconflow/onediff/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=siliconflow/onediff" />
-</a>
