@@ -15,7 +15,8 @@ Thanks to our contributors:
 https://github.com/siliconflow/onediff/issues?q=is%3Aissue+is%3Aopen+label%3Agood-for-contribute
 
 ## Contribute doc
-https://github.com/siliconflow/onediff?tab=readme-ov-file#installation
+Intallation: https://github.com/siliconflow/onediff?tab=readme-ov-file#installation
+Debug: https://github.com/siliconflow/onediff/wiki/How-to-Run-or-Debug-OneDiff
 
 ## Special Interest Groups(SIGs)
 All community issues: <a href="https://github.com/siliconflow/onediff/issues?q=is%3Aopen+is%3Aissue"><img src="https://img.shields.io/github/issues/siliconflow/onediff"></a> <a href="https://github.com/siliconflow/onediff/issues?q=is%3Aissue+is%3Aclosed"><img src="https://img.shields.io/github/issues-closed/siliconflow/onediff?color=blue"></a>
