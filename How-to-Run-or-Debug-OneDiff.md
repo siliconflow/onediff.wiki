@@ -1,5 +1,5 @@
 ## How to Run
-https://github.com/siliconflow/onediff?tab=readme-ov-file#install-from-source-or-using-in-docker
+https://github.com/siliconflow/onediff/tree/main/onediff_diffusers_extensions/examples/sd1.5
 
 
 ## How to Debug
