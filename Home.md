@@ -4,8 +4,9 @@
  - https://github.com/siliconflow/onediff/tree/main?tab=readme-ov-file#installation
 
 ### Diffusers support
-- SDXL https://github.com/siliconflow/onediff/edit/main/onediff_diffusers_extensions/examples/text_to_image_sdxl.py
-- SDXL Quantization https://github.com/siliconflow/onediff/blob/main/README_ENTERPRISE.md#diffusers-sdxl
+- SDXL 
+  - SDXL Base https://github.com/siliconflow/onediff/edit/main/onediff_diffusers_extensions/examples/text_to_image_sdxl.py
+  - SDXL Quantization https://github.com/siliconflow/onediff/blob/main/README_ENTERPRISE.md#diffusers-sdxl
 
 ### ComfyUI support
 - SDXL 
