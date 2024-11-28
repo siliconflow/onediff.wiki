@@ -1,13 +1,25 @@
 # OneDiff Docs
 ## Guides
 ### Installation
-https://github.com/siliconflow/onediff/tree/main?tab=readme-ov-file#installation
+ - https://github.com/siliconflow/onediff/tree/main?tab=readme-ov-file#installation
 
 ### Diffusers support
 - SDXL https://github.com/siliconflow/onediff/edit/main/onediff_diffusers_extensions/examples/text_to_image_sdxl.py
+- SDXL Quantization https://github.com/siliconflow/onediff/blob/main/README_ENTERPRISE.md#diffusers-sdxl
 
 ### ComfyUI support
-- SDXL https://github.com/siliconflow/onediff/tree/main/onediff_comfy_nodes#load-checkpoint---onediff
+- SDXL 
+  - SDXL Base https://github.com/siliconflow/onediff/tree/main/onediff_comfy_nodes#load-checkpoint---onediff
+  - SDXL Quantization https://github.com/siliconflow/onediff/blob/main/README_ENTERPRISE.md#comfyui-sdxl
+  - SDXL InstantID
+    - InstantID version https://github.com/siliconflow/onediff/tree/main/onediff_comfy_nodes/docs#install-cubiqcomfyui_instantid
+    - Example https://github.com/siliconflow/onediff/tree/main/onediff_comfy_nodes/benchmarks/resources/workflows/oneflow/ComfyUI_InstantID
+  - SDXL Ipadaptor
+    - Ipadaptor version https://github.com/siliconflow/onediff/tree/main/onediff_comfy_nodes/docs#install-cubiqcomfyui_ipadapter_plus
+    - Example https://github.com/siliconflow/onediff/tree/main/onediff_comfy_nodes/benchmarks/resources/workflows/oneflow/ComfyUI_IPAdapter_plus
+  - SDXL PuLID
+    - PuLID version https://github.com/siliconflow/onediff/tree/main/onediff_comfy_nodes/docs#cubiqpulid_comfyui
+    - Example https://github.com/siliconflow/onediff/tree/main/onediff_comfy_nodes/benchmarks/resources/workflows/oneflow/PuLID_ComfyUI
 
 ## Community
 ### Status
