@@ -1,6 +1,13 @@
 # OneDiff Docs
 ## Guides
+### Installation
+https://github.com/siliconflow/onediff/tree/main?tab=readme-ov-file#installation
 
+### Diffusers support
+- SDXL https://github.com/siliconflow/onediff/edit/main/onediff_diffusers_extensions/examples/text_to_image_sdxl.py
+
+### ComfyUI support
+- SDXL https://github.com/siliconflow/onediff/tree/main/onediff_comfy_nodes#load-checkpoint---onediff
 
 ## Community
 ### Status
