@@ -9,6 +9,11 @@
   - The maximum supported diffusers version number: 0.29.2
   - SDXL Base https://github.com/siliconflow/onediff/edit/main/onediff_diffusers_extensions/examples/text_to_image_sdxl.py
   - SDXL Quantization https://github.com/siliconflow/onediff/blob/main/README_ENTERPRISE.md#diffusers-sdxl
+- Flux
+  - Compiler backend: nexfort
+  - The maximum supported diffusers version number: 0.30.0
+  - Flux Base https://github.com/siliconflow/onediff/tree/main/onediff_diffusers_extensions/examples/flux#acceleration-with-onediff-community
+  - Flux quantization https://github.com/siliconflow/onediff/tree/main/onediff_diffusers_extensions/examples/flux#acceleration-with-onediff-enterprisewith-quantization
 
 ### ComfyUI support
 - SDXL 
