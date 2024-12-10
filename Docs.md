@@ -1,4 +1,4 @@
-# OneDiff Docs
+
 ## Guides
 ### Installation
  - https://github.com/siliconflow/onediff/tree/main?tab=readme-ov-file#installation
